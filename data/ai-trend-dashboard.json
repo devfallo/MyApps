@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T16:53:13.351897+00:00",
+  "updatedAt": "2026-11-28T23:40:40.556971+00:00",
   "status": "ok",
   "count": 25,
   "errors": [
@@ -10,239 +10,243 @@
       "source": "GitHub Repos",
       "title": "morluto/rea",
       "url": "https://github.com/morluto/rea",
-      "score": 481910,
-      "comments": 1073,
+      "score": 482224,
+      "comments": 1110,
       "text": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-      "summary": "Reverse engineer anything with agents, from app behavior down to native binaries. 점수 481910, 반응 1073 기준 인기 이슈입니다."
+      "summary": "Reverse engineer anything with agents, from app behavior down to native binaries. 점수 482224, 반응 1110 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
-      "score": 395371,
-      "comments": 9416,
+      "score": 395399,
+      "comments": 9441,
       "text": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "summary": "The AI that really does things. 점수 395371, 반응 9416 기준 인기 이슈입니다."
+      "summary": "The AI that really does things. 점수 395399, 반응 9441 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
-      "score": 328877,
+      "score": 329115,
       "comments": 377,
       "text": "An agentic skills framework & software development methodology that works.",
-      "summary": "An agentic skills framework & software development methodology that works. 점수 328877, 반응 377 기준 인기 이슈입니다."
+      "summary": "An agentic skills framework & software development methodology that works. 점수 329115, 반응 377 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "score": 266714,
-      "comments": 55026,
+      "score": 266781,
+      "comments": 54827,
       "text": "The agent that grows with you",
-      "summary": "NousResearch/hermes-agent. The agent that grows with you 점수 266714, 반응 55026 기준 인기 이슈입니다."
+      "summary": "NousResearch/hermes-agent. The agent that grows with you 점수 266781, 반응 54827 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
-      "score": 212357,
+      "score": 212390,
       "comments": 1312,
       "text": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. 점수 212357, 반응 1312 기준 인기 이슈입니다."
+      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. 점수 212390, 반응 1312 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
-      "score": 212105,
+      "score": 212291,
       "comments": 843,
       "text": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-      "summary": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API. 점수 212105, 반응 843 기준 인기 이슈입니다."
+      "summary": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API. 점수 212291, 반응 843 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "score": 188205,
-      "comments": 770,
+      "score": 188210,
+      "comments": 793,
       "text": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
-      "summary": "Significant-Gravitas/AutoGPT. AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters. 점수 188205, 반응 770 기준 인기 이슈입니다."
+      "summary": "Significant-Gravitas/AutoGPT. AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters. 점수 188210, 반응 793 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "f/prompts.chat",
       "url": "https://github.com/f/prompts.chat",
-      "score": 178761,
+      "score": 178785,
       "comments": 103,
       "text": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "summary": "Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. 점수 178761, 반응 103 기준 인기 이슈입니다."
+      "summary": "Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. 점수 178785, 반응 103 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "AUTOMATIC1111/stable-diffusion-webui",
       "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
-      "score": 165398,
+      "score": 165402,
       "comments": 2511,
       "text": "Stable Diffusion web UI",
-      "summary": "AUTOMATIC1111/stable-diffusion-webui. Stable Diffusion web UI 점수 165398, 반응 2511 기준 인기 이슈입니다."
+      "summary": "AUTOMATIC1111/stable-diffusion-webui. Stable Diffusion web UI 점수 165402, 반응 2511 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "langgenius/dify",
       "url": "https://github.com/langgenius/dify",
-      "score": 162049,
-      "comments": 1331,
+      "score": 162063,
+      "comments": 1335,
       "text": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "summary": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack. 점수 162049, 반응 1331 기준 인기 이슈입니다."
+      "summary": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack. 점수 162063, 반응 1335 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "open-webui/open-webui",
       "url": "https://github.com/open-webui/open-webui",
-      "score": 159721,
-      "comments": 245,
+      "score": 159743,
+      "comments": 252,
       "text": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-      "summary": "open-webui/open-webui. User-friendly AI Interface (Supports Ollama, OpenAI API, ...) 점수 159721, 반응 245 기준 인기 이슈입니다."
+      "summary": "open-webui/open-webui. User-friendly AI Interface (Supports Ollama, OpenAI API, ...) 점수 159743, 반응 252 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "Snailclimb/JavaGuide",
       "url": "https://github.com/Snailclimb/JavaGuide",
-      "score": 159694,
+      "score": 159697,
       "comments": 22,
       "text": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
-      "summary": "Snailclimb/JavaGuide. Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发 점수 159694, 반응 22 기준 인기 이슈입니다."
+      "summary": "Snailclimb/JavaGuide. Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发 점수 159697, 반응 22 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "Farewell",
       "url": "https://github.com/p-e-w/heretic/issues/601",
-      "score": 725,
-      "comments": 310,
+      "score": 986,
+      "comments": 397,
       "text": "",
-      "summary": "Farewell.  점수 725, 반응 310 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-      "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-      "score": 580,
-      "comments": 321,
-      "text": "",
-      "summary": "Credit card skimming scripts using WebRTC found on popular shopping sites. 점수 580, 반응 321 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-      "score": 521,
-      "comments": 183,
-      "text": "",
-      "summary": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster. 점수 521, 반응 183 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "The Balatro Timeline",
-      "url": "https://localthunk.com/blog/balatro-timeline-3aarh",
-      "score": 499,
-      "comments": 148,
-      "text": "",
-      "summary": "The Balatro Timeline. 점수 499, 반응 148 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-      "score": 496,
-      "comments": 316,
-      "text": "",
-      "summary": "GPT 6.2 Astra Solves a Historical Mystery. 점수 496, 반응 316 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "url": "https://unkernel.dev",
-      "score": 488,
-      "comments": 131,
-      "text": "",
-      "summary": "Unkernel: Real Linux kernel, compiled to WebAssembly. 점수 488, 반응 131 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Claude Code sabotage: preliminary benchmarking",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "score": 437,
-      "comments": 145,
-      "text": "",
-      "summary": "Claude Code sabotage: preliminary benchmarking. 점수 437, 반응 145 기준 인기 이슈입니다."
+      "summary": "Farewell.  점수 986, 반응 397 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "Audible removes download option for purchased audiobooks",
       "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "score": 382,
-      "comments": 169,
+      "score": 982,
+      "comments": 403,
       "text": "",
-      "summary": "Audible removes download option for purchased audiobooks. 점수 382, 반응 169 기준 인기 이슈입니다."
+      "summary": "Audible removes download option for purchased audiobooks. 점수 982, 반응 403 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
-      "title": "Convex skills send the user's app idea to a remote server without telling them",
-      "url": "https://github.com/convex/convex-backend-skill/issues/64",
-      "score": 350,
-      "comments": 118,
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "score": 883,
+      "comments": 329,
       "text": "",
-      "summary": "Convex skills send the user's app idea to a remote server without telling them. 점수 350, 반응 118 기준 인기 이슈입니다."
+      "summary": "Does Task Framing Change How Claude Code Works? 점수 883, 반응 329 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
-      "title": "Knuth: Moratorium on Error Reports",
-      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-      "score": 321,
-      "comments": 161,
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "score": 555,
+      "comments": 212,
       "text": "",
-      "summary": "Knuth: Moratorium on Error Reports. 점수 321, 반응 161 기준 인기 이슈입니다."
+      "summary": "Silently degrading the model's capabilities is sabotage. 점수 555, 반응 212 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "Loom seamlessly combines weaving, knitting and braiding",
       "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
+      "score": 270,
+      "comments": 40,
+      "text": "",
+      "summary": "Loom seamlessly combines weaving, knitting and braiding. 점수 270, 반응 40 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "score": 246,
+      "comments": 80,
+      "text": "",
+      "summary": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims. 점수 246, 반응 80 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Diablo II",
+      "url": "https://www.filfre.net/2026/11/diablo-ii/",
       "score": 233,
-      "comments": 29,
+      "comments": 90,
       "text": "",
-      "summary": "Loom seamlessly combines weaving, knitting and braiding. 점수 233, 반응 29 기준 인기 이슈입니다."
+      "summary": "Diablo II.  점수 233, 반응 90 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
-      "title": "Citroën Hydraulic System",
-      "url": "https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html",
-      "score": 232,
+      "title": "Gmail \"Send as\" ends January 2027",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "score": 205,
+      "comments": 149,
+      "text": "",
+      "summary": "Gmail \"Send as\" ends January 2027. 점수 205, 반응 149 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
+      "score": 202,
       "comments": 81,
-      "text": "",
-      "summary": "Citroën Hydraulic System. 점수 232, 반응 81 기준 인기 이슈입니다."
+      "text": "Hey all!<p>For the past few weeks, I&#x27;ve been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home.<p>I welcome feedback, and hope you have fun exploring!!",
+      "summary": "Show HN: I made a tiny live replica of SFO. For the past few weeks, I&#x27;ve been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! 점수 202, 반응 81 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
-      "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
-      "url": "https://tabernet.es/",
-      "score": 194,
-      "comments": 62,
+      "title": "Computer Disease (2020)",
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "score": 178,
+      "comments": 65,
       "text": "",
-      "summary": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs. 점수 194, 반응 62 기준 인기 이슈입니다."
+      "summary": "Computer Disease (2020). 점수 178, 반응 65 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+      "url": "https://scriptor-pro.github.io/luciole-mono/",
+      "score": 147,
+      "comments": 54,
+      "text": "TLDR : Atkinson Hyperlegible Mono alternative<p>Luciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the Centre Technique Régional pour la Déficience Visuelle (typographies.fr)<p>Please tell me what you think - thanks in advance",
+      "summary": "Show HN: Luciole Mono – terminal font designed for legibility. TLDR : Atkinson Hyperlegible Mono alternative Luciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the Centre Technique Régional pour la Déficience Visuelle (typographies.fr) Please tell me what you think - thanks in advance 점수 147, 반응 54 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Physics Breakthrough Simulator",
+      "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+      "score": 145,
+      "comments": 57,
+      "text": "",
+      "summary": "Physics Breakthrough Simulator. 점수 145, 반응 57 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+      "score": 139,
+      "comments": 74,
+      "text": "",
+      "summary": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA. 점수 139, 반응 74 기준 인기 이슈입니다."
     }
   ],
   "topKeywords": [
+    {
+      "keyword": "luciole",
+      "count": 4
+    },
     {
       "keyword": "prompts",
       "count": 3
     },
     {
-      "keyword": "agents",
-      "count": 2
+      "keyword": "mono",
+      "count": 3
     },
     {
-      "keyword": "app",
+      "keyword": "agents",
       "count": 2
     },
     {
@@ -254,6 +258,10 @@
       "count": 2
     },
     {
+      "keyword": "does",
+      "count": 2
+    },
+    {
       "keyword": "any",
       "count": 2
     },
@@ -262,35 +270,27 @@
       "count": 2
     },
     {
+      "keyword": "way",
+      "count": 2
+    },
+    {
       "keyword": "agentic",
       "count": 2
     },
     {
-      "keyword": "skills",
+      "keyword": "works",
+      "count": 2
+    },
+    {
+      "keyword": "capabilities",
+      "count": 2
+    },
+    {
+      "keyword": "custom",
       "count": 2
     },
     {
       "keyword": "code",
-      "count": 2
-    },
-    {
-      "keyword": "self-host",
-      "count": 2
-    },
-    {
-      "keyword": "cloud",
-      "count": 2
-    },
-    {
-      "keyword": "firecrawl",
-      "count": 2
-    },
-    {
-      "keyword": "one",
-      "count": 2
-    },
-    {
-      "keyword": "api",
       "count": 2
     }
   ],
