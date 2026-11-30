@@ -1,12 +1,14 @@
 {
-  "updatedAt": "2026-11-30T06:55:37.310632+00:00",
+  "updatedAt": "2026-11-30T20:55:33.121432+00:00",
   "status": "ok",
   "keywords": [],
-  "scannedCount": 40,
+  "scannedCount": 20,
   "newMatchCount": 0,
   "matchHistory": [],
   "keywordStats": [],
   "notifications": [],
   "seenUrls": [],
-  "errors": []
+  "errors": [
+    "fetch_github_discussions: HTTP Error 403: rate limit exceeded"
+  ]
 }
