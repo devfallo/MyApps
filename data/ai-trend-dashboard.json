@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T09:40:43.846978+00:00",
+  "updatedAt": "2026-12-04T19:03:21.641836+00:00",
   "status": "ok",
   "count": 25,
   "errors": [
@@ -10,73 +10,73 @@
       "source": "GitHub Repos",
       "title": "morluto/rea",
       "url": "https://github.com/morluto/rea",
-      "score": 488970,
+      "score": 489405,
       "comments": 1197,
       "text": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-      "summary": "Reverse engineer anything with agents, from app behavior down to native binaries. 점수 488970, 반응 1197 기준 인기 이슈입니다."
+      "summary": "Reverse engineer anything with agents, from app behavior down to native binaries. 점수 489405, 반응 1197 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
-      "score": 395636,
-      "comments": 9772,
+      "score": 395639,
+      "comments": 9890,
       "text": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "summary": "The AI that really does things. 점수 395636, 반응 9772 기준 인기 이슈입니다."
+      "summary": "The AI that really does things. 점수 395639, 반응 9890 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
-      "score": 332526,
+      "score": 332741,
       "comments": 389,
       "text": "An agentic skills framework & software development methodology that works.",
-      "summary": "An agentic skills framework & software development methodology that works. 점수 332526, 반응 389 기준 인기 이슈입니다."
+      "summary": "An agentic skills framework & software development methodology that works. 점수 332741, 반응 389 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "score": 268197,
-      "comments": 54377,
+      "score": 268312,
+      "comments": 54514,
       "text": "The agent that grows with you",
-      "summary": "NousResearch/hermes-agent. The agent that grows with you 점수 268197, 반응 54377 기준 인기 이슈입니다."
+      "summary": "NousResearch/hermes-agent. The agent that grows with you 점수 268312, 반응 54514 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
-      "score": 216574,
+      "score": 216804,
       "comments": 875,
       "text": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. 점수 216574, 반응 875 기준 인기 이슈입니다."
+      "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. 점수 216804, 반응 875 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
-      "score": 213078,
-      "comments": 1306,
+      "score": 213126,
+      "comments": 1315,
       "text": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. 점수 213078, 반응 1306 기준 인기 이슈입니다."
+      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. 점수 213126, 반응 1315 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "score": 188275,
-      "comments": 854,
+      "score": 188278,
+      "comments": 843,
       "text": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "summary": "Significant-Gravitas/AutoGPT. AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. 점수 188275, 반응 854 기준 인기 이슈입니다."
+      "summary": "Significant-Gravitas/AutoGPT. AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. 점수 188278, 반응 843 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "f/prompts.chat",
       "url": "https://github.com/f/prompts.chat",
-      "score": 179238,
-      "comments": 102,
+      "score": 179269,
+      "comments": 100,
       "text": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "summary": "Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. 점수 179238, 반응 102 기준 인기 이슈입니다."
+      "summary": "Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. 점수 179269, 반응 100 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
@@ -91,19 +91,19 @@
       "source": "GitHub Repos",
       "title": "langgenius/dify",
       "url": "https://github.com/langgenius/dify",
-      "score": 162398,
-      "comments": 1357,
+      "score": 162426,
+      "comments": 1370,
       "text": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "summary": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack. 점수 162398, 반응 1357 기준 인기 이슈입니다."
+      "summary": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack. 점수 162426, 반응 1370 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "open-webui/open-webui",
       "url": "https://github.com/open-webui/open-webui",
-      "score": 160203,
-      "comments": 239,
+      "score": 160239,
+      "comments": 281,
       "text": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-      "summary": "open-webui/open-webui. User-friendly AI Interface (Supports Ollama, OpenAI API, ...) 점수 160203, 반응 239 기준 인기 이슈입니다."
+      "summary": "open-webui/open-webui. User-friendly AI Interface (Supports Ollama, OpenAI API, ...) 점수 160239, 반응 281 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
@@ -116,142 +116,126 @@
     },
     {
       "source": "Hacker News",
-      "title": "Prelude 9B open European model",
-      "url": "https://openeurollm.eu/blog/prelude-announcement",
-      "score": 892,
-      "comments": 229,
-      "text": "",
-      "summary": "Prelude 9B open European model. 점수 892, 반응 229 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
       "title": "Rex is now available to everyone",
       "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-      "score": 866,
-      "comments": 295,
+      "score": 1036,
+      "comments": 363,
       "text": "",
-      "summary": "Rex is now available to everyone. 점수 866, 반응 295 기준 인기 이슈입니다."
+      "summary": "Rex is now available to everyone. 점수 1036, 반응 363 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "Cloudflare will be fully post-quantum in 2027",
       "url": "https://blog.cloudflare.com/project-quantum-leap/",
-      "score": 849,
-      "comments": 425,
+      "score": 905,
+      "comments": 448,
       "text": "",
-      "summary": "Cloudflare will be fully post-quantum in 2027. 점수 849, 반응 425 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Qwen4-35B-A3B",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "score": 681,
-      "comments": 149,
-      "text": "<a href=\"https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;models&#x2F;qwen4-35b-a3b\" rel=\"nofollow\">https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;models&#x2F;qwen4-35b-a3b</a>",
-      "summary": "https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;models&#x2F;qwen4-35b-a3b 점수 681, 반응 149 기준 인기 이슈입니다."
+      "summary": "Cloudflare will be fully post-quantum in 2027. 점수 905, 반응 448 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "How far behind are open-weight models?",
       "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-      "score": 668,
-      "comments": 529,
+      "score": 784,
+      "comments": 610,
       "text": "",
-      "summary": "How far behind are open-weight models?. 점수 668, 반응 529 기준 인기 이슈입니다."
+      "summary": "How far behind are open-weight models?. 점수 784, 반응 610 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
-      "title": "I quit big tech to build with AI",
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "score": 576,
-      "comments": 280,
-      "text": "Author here. I’m a career mechanical&#x2F;product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking.<p>Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsoleted most of my 5-month, 89-step stateless pipeline, letting me refactor down to 15 steps and delete ~100k LOC while making the engine stronger across new domains.<p>Happy to answer technical questions on preventing architectural drift across 1,000+ agent sessions, solver&#x2F;LLM boundaries, or the 89→15 step rebuild.",
-      "summary": "I quit big tech to build with AI. I’m a career mechanical&#x2F;product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking. Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsoleted most of my 5-month, 89-step stateless pipeline, letting me refactor down to 15 steps and delete ~100k LOC while making the engine stronger across new domains. 점수 576, 반응 280 기준 인기 이슈입니다."
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+      "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+      "score": 468,
+      "comments": 168,
+      "text": "",
+      "summary": "US banks are sharing Social Security numbers with advertising giants Reddit, X. 점수 468, 반응 168 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "score": 495,
-      "comments": 169,
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "score": 464,
+      "comments": 245,
       "text": "",
-      "summary": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model. 점수 495, 반응 169 기준 인기 이슈입니다."
+      "summary": "Keeping HTTPS Connections Safe in Chrome. 점수 464, 반응 245 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
-      "title": "Laravel for COBOL",
-      "url": "https://github.com/pihedy/laravel-cobol",
-      "score": 435,
-      "comments": 137,
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "score": 450,
+      "comments": 245,
       "text": "",
-      "summary": "Laravel for COBOL.  점수 435, 반응 137 기준 인기 이슈입니다."
+      "summary": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill). 점수 450, 반응 245 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
-      "title": "Post-quantum key exchange in Tailscale v1.106",
-      "url": "https://tailscale.com/blog/pqc-key-exchange",
-      "score": 426,
-      "comments": 72,
+      "title": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
+      "url": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
+      "score": 436,
+      "comments": 297,
       "text": "",
-      "summary": "Post-quantum key exchange in Tailscale v1.106. 점수 426, 반응 72 기준 인기 이슈입니다."
+      "summary": "Richest 0.01% of Americans now hold their largest share of wealth in US history. 점수 436, 반응 297 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
-      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-      "score": 329,
-      "comments": 69,
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "score": 385,
+      "comments": 254,
       "text": "",
-      "summary": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090. 점수 329, 반응 69 기준 인기 이슈입니다."
+      "summary": "Did AI rediscover a cryptographic attack NSA had known since 2015?. 점수 385, 반응 254 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
-      "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
-      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
-      "score": 304,
-      "comments": 212,
+      "title": "Avoiding embarrassment is getting expensive",
+      "url": "https://tornikeo.com/avoiding-embarrassment/",
+      "score": 366,
+      "comments": 225,
       "text": "",
-      "summary": "macOS 27.3: New \"Accessibility\" Permission Warning. 점수 304, 반응 212 기준 인기 이슈입니다."
+      "summary": "Avoiding embarrassment is getting expensive. 점수 366, 반응 225 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
-      "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
-      "url": "https://playground.archlang.uk/",
-      "score": 232,
-      "comments": 61,
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "score": 311,
+      "comments": 57,
       "text": "",
-      "summary": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF. 점수 232, 반응 61 기준 인기 이슈입니다."
+      "summary": "How I almost found the eMudhra d=4 Private Key. 점수 311, 반응 57 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
-      "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
-      "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
-      "score": 222,
-      "comments": 118,
+      "title": "An OS with no threads: The Actor Model",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "score": 246,
+      "comments": 123,
       "text": "",
-      "summary": "Man hooks up his 1994 Jeep Cherokee to ChatGPT. 점수 222, 반응 118 기준 인기 이슈입니다."
+      "summary": "An OS with no threads: The Actor Model. 점수 246, 반응 123 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Got PQC?",
+      "url": "https://www.gotpqc.com",
+      "score": 243,
+      "comments": 116,
+      "text": "",
+      "summary": "Got PQC?.  점수 243, 반응 116 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "HN Jobs Trends",
+      "url": "https://hnjobs.mathieularose.com/",
+      "score": 191,
+      "comments": 114,
+      "text": "",
+      "summary": "HN Jobs Trends.  점수 191, 반응 114 기준 인기 이슈입니다."
     }
   ],
   "topKeywords": [
     {
-      "keyword": "x2f",
-      "count": 10
-    },
-    {
       "keyword": "agents",
-      "count": 4
-    },
-    {
-      "keyword": "model",
-      "count": 4
-    },
-    {
-      "keyword": "build",
-      "count": 4
-    },
-    {
-      "keyword": "models",
-      "count": 4
+      "count": 3
     },
     {
       "keyword": "platform",
@@ -266,24 +250,12 @@
       "count": 3
     },
     {
+      "keyword": "model",
+      "count": 3
+    },
+    {
       "keyword": "prompts",
       "count": 3
-    },
-    {
-      "keyword": "qwen4-35b-a3b",
-      "count": 3
-    },
-    {
-      "keyword": "across",
-      "count": 3
-    },
-    {
-      "keyword": "engineer",
-      "count": 2
-    },
-    {
-      "keyword": "down",
-      "count": 2
     },
     {
       "keyword": "native",
@@ -291,6 +263,34 @@
     },
     {
       "keyword": "openclaw",
+      "count": 2
+    },
+    {
+      "keyword": "any",
+      "count": 2
+    },
+    {
+      "keyword": "agentic",
+      "count": 2
+    },
+    {
+      "keyword": "infrastructure",
+      "count": 2
+    },
+    {
+      "keyword": "web",
+      "count": 2
+    },
+    {
+      "keyword": "cloud",
+      "count": 2
+    },
+    {
+      "keyword": "autogpt",
+      "count": 2
+    },
+    {
+      "keyword": "share",
       "count": 2
     }
   ],
