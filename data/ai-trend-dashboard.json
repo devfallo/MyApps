@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T21:52:54.490239+00:00",
+  "updatedAt": "2026-12-07T03:29:50.964500+00:00",
   "status": "ok",
   "count": 25,
   "errors": [
@@ -10,229 +10,241 @@
       "source": "GitHub Repos",
       "title": "morluto/rea",
       "url": "https://github.com/morluto/rea",
-      "score": 491357,
-      "comments": 1279,
+      "score": 491574,
+      "comments": 1287,
       "text": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools 점수 491357, 반응 1279 기준 인기 이슈입니다."
+      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools 점수 491574, 반응 1287 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
-      "score": 395740,
-      "comments": 9518,
+      "score": 395748,
+      "comments": 9560,
       "text": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "summary": "The AI that really does things. 점수 395740, 반응 9518 기준 인기 이슈입니다."
+      "summary": "The AI that really does things. 점수 395748, 반응 9560 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
-      "score": 333851,
+      "score": 333994,
       "comments": 390,
       "text": "An agentic skills framework & software development methodology that works.",
-      "summary": "An agentic skills framework & software development methodology that works. 점수 333851, 반응 390 기준 인기 이슈입니다."
+      "summary": "An agentic skills framework & software development methodology that works. 점수 333994, 반응 390 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "score": 268769,
-      "comments": 54446,
+      "score": 268797,
+      "comments": 54506,
       "text": "The agent that grows with you",
-      "summary": "NousResearch/hermes-agent. The agent that grows with you 점수 268769, 반응 54446 기준 인기 이슈입니다."
+      "summary": "NousResearch/hermes-agent. The agent that grows with you 점수 268797, 반응 54506 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
-      "score": 217554,
-      "comments": 901,
+      "score": 217635,
+      "comments": 904,
       "text": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. 점수 217554, 반응 901 기준 인기 이슈입니다."
+      "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. 점수 217635, 반응 904 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
-      "score": 213320,
-      "comments": 1339,
+      "score": 213346,
+      "comments": 1359,
       "text": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. 점수 213320, 반응 1339 기준 인기 이슈입니다."
+      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. 점수 213346, 반응 1359 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "score": 188312,
-      "comments": 844,
+      "score": 188318,
+      "comments": 850,
       "text": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "summary": "Significant-Gravitas/AutoGPT. AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. 점수 188312, 반응 844 기준 인기 이슈입니다."
+      "summary": "Significant-Gravitas/AutoGPT. AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. 점수 188318, 반응 850 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "f/prompts.chat",
       "url": "https://github.com/f/prompts.chat",
-      "score": 179362,
+      "score": 179375,
       "comments": 102,
       "text": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "summary": "Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. 점수 179362, 반응 102 기준 인기 이슈입니다."
+      "summary": "Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. 점수 179375, 반응 102 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "AUTOMATIC1111/stable-diffusion-webui",
       "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
-      "score": 165421,
+      "score": 165419,
       "comments": 2511,
       "text": "Stable Diffusion web UI",
-      "summary": "AUTOMATIC1111/stable-diffusion-webui. Stable Diffusion web UI 점수 165421, 반응 2511 기준 인기 이슈입니다."
+      "summary": "AUTOMATIC1111/stable-diffusion-webui. Stable Diffusion web UI 점수 165419, 반응 2511 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "langgenius/dify",
       "url": "https://github.com/langgenius/dify",
-      "score": 162523,
-      "comments": 1385,
+      "score": 162544,
+      "comments": 1401,
       "text": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "summary": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack. 점수 162523, 반응 1385 기준 인기 이슈입니다."
+      "summary": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack. 점수 162544, 반응 1401 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "open-webui/open-webui",
       "url": "https://github.com/open-webui/open-webui",
-      "score": 160379,
-      "comments": 303,
+      "score": 160392,
+      "comments": 245,
       "text": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-      "summary": "open-webui/open-webui. User-friendly AI Interface (Supports Ollama, OpenAI API, ...) 점수 160379, 반응 303 기준 인기 이슈입니다."
+      "summary": "open-webui/open-webui. User-friendly AI Interface (Supports Ollama, OpenAI API, ...) 점수 160392, 반응 245 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "Snailclimb/JavaGuide",
       "url": "https://github.com/Snailclimb/JavaGuide",
-      "score": 159809,
+      "score": 159810,
       "comments": 25,
       "text": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
-      "summary": "Snailclimb/JavaGuide. Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发 점수 159809, 반응 25 기준 인기 이슈입니다."
+      "summary": "Snailclimb/JavaGuide. Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发 점수 159810, 반응 25 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "Making open-source models reliable research assistants for mathematicians",
       "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "score": 654,
-      "comments": 252,
+      "score": 816,
+      "comments": 296,
       "text": "",
-      "summary": "Making open-source models reliable research assistants for mathematicians. 점수 654, 반응 252 기준 인기 이슈입니다."
+      "summary": "Making open-source models reliable research assistants for mathematicians. 점수 816, 반응 296 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
-      "title": "LLM UI Smells and How to Avoid Them",
+      "title": "LLM UI smells and how to avoid them",
       "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "score": 519,
-      "comments": 242,
+      "score": 799,
+      "comments": 286,
       "text": "",
-      "summary": "LLM UI Smells and How to Avoid Them. 점수 519, 반응 242 기준 인기 이슈입니다."
+      "summary": "LLM UI smells and how to avoid them. 점수 799, 반응 286 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "The bitter lesson for agent memory",
       "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "score": 515,
-      "comments": 161,
+      "score": 581,
+      "comments": 179,
       "text": "",
-      "summary": "The bitter lesson for agent memory. 점수 515, 반응 161 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
-      "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
-      "score": 468,
-      "comments": 79,
-      "text": "",
-      "summary": "Snakes can cartwheel, hilarious new slow-motion footage shows. 점수 468, 반응 79 기준 인기 이슈입니다."
+      "summary": "The bitter lesson for agent memory. 점수 581, 반응 179 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "Local models are good enough now",
       "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
-      "score": 447,
-      "comments": 377,
+      "score": 537,
+      "comments": 428,
       "text": "",
-      "summary": "Local models are good enough now. 점수 447, 반응 377 기준 인기 이슈입니다."
+      "summary": "Local models are good enough now. 점수 537, 반응 428 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
-      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "score": 397,
-      "comments": 121,
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "score": 502,
+      "comments": 299,
       "text": "",
-      "summary": "MAI Transcribe 2.5: The new frontier of speech recognition. 점수 397, 반응 121 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-      "score": 391,
-      "comments": 141,
-      "text": "",
-      "summary": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384. 점수 391, 반응 141 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-      "score": 320,
-      "comments": 113,
-      "text": "",
-      "summary": "Gaia unveils two-billion-star map of our galaxy and beyond. 점수 320, 반응 113 기준 인기 이슈입니다."
+      "summary": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI. 점수 502, 반응 299 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "Cracking the cryptogram in a Zürich law firm's window",
       "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-      "score": 320,
-      "comments": 58,
+      "score": 450,
+      "comments": 75,
       "text": "",
-      "summary": "Cracking the cryptogram in a Zürich law firm's window. 점수 320, 반응 58 기준 인기 이슈입니다."
+      "summary": "Cracking the cryptogram in a Zürich law firm's window. 점수 450, 반응 75 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
-      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
-      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
-      "score": 283,
-      "comments": 135,
-      "text": "",
-      "summary": "Intel confirms Hyper-Threading flaw in several CPUs. 점수 283, 반응 135 기준 인기 이슈입니다."
+      "title": "I randomly started caring about coconut water",
+      "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+      "score": 361,
+      "comments": 232,
+      "text": "<a href=\"https:&#x2F;&#x2F;natewooding.com&#x2F;coconut-water-data.html\" rel=\"nofollow\">https:&#x2F;&#x2F;natewooding.com&#x2F;coconut-water-data.html</a>",
+      "summary": "I randomly started caring about coconut water. https:&#x2F;&#x2F;natewooding.com&#x2F;coconut-water-data.html 점수 361, 반응 232 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "How Hot Are Mitochondria?",
       "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
-      "score": 253,
-      "comments": 104,
+      "score": 312,
+      "comments": 124,
       "text": "",
-      "summary": "How Hot Are Mitochondria?. 점수 253, 반응 104 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "I Randomly Started Caring About Coconut Water",
-      "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
-      "score": 201,
-      "comments": 127,
-      "text": "",
-      "summary": "I Randomly Started Caring About Coconut Water. 점수 201, 반응 127 기준 인기 이슈입니다."
+      "summary": "How Hot Are Mitochondria?. 점수 312, 반응 124 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
       "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
-      "score": 201,
-      "comments": 122,
+      "score": 274,
+      "comments": 185,
       "text": "",
-      "summary": "Gox still hasn't finished paying creditors, 12 years on. 점수 201, 반응 122 기준 인기 이슈입니다."
+      "summary": "Gox still hasn't finished paying creditors, 12 years on. 점수 274, 반응 185 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "How fast can you break an elliptic curve?",
+      "url": "https://ecdlp.live/",
+      "score": 237,
+      "comments": 69,
+      "text": "",
+      "summary": "How fast can you break an elliptic curve?. 점수 237, 반응 69 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "score": 195,
+      "comments": 50,
+      "text": "",
+      "summary": "Claude now burns your own tokens preparing bug reports for Anthropic. 점수 195, 반응 50 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "score": 190,
+      "comments": 166,
+      "text": "",
+      "summary": "NSA weighing restrictions on AI-powered cryptography work. 점수 190, 반응 166 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+      "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+      "score": 147,
+      "comments": 52,
+      "text": "",
+      "summary": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts. 점수 147, 반응 52 기준 인기 이슈입니다."
     }
   ],
   "topKeywords": [
+    {
+      "keyword": "x2f",
+      "count": 6
+    },
+    {
+      "keyword": "prompts",
+      "count": 4
+    },
+    {
+      "keyword": "https",
+      "count": 3
+    },
     {
       "keyword": "platform",
       "count": 3
@@ -243,10 +255,6 @@
     },
     {
       "keyword": "self-host",
-      "count": 3
-    },
-    {
-      "keyword": "prompts",
       "count": 3
     },
     {
@@ -283,14 +291,6 @@
     },
     {
       "keyword": "infrastructure",
-      "count": 2
-    },
-    {
-      "keyword": "agents",
-      "count": 2
-    },
-    {
-      "keyword": "web",
       "count": 2
     }
   ],
