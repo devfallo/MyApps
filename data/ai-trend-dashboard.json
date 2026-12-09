@@ -1,207 +1,296 @@
 {
-  "updatedAt": "2026-12-09T04:46:51.094129+00:00",
+  "updatedAt": "2026-12-09T20:59:24.140863+00:00",
   "status": "ok",
-  "count": 15,
+  "count": 25,
   "errors": [
-    "fetch_github_hot: HTTP Error 403: rate limit exceeded",
     "fetch_reddit: HTTP Error 403: Blocked"
   ],
   "highlights": [
     {
-      "source": "Hacker News",
-      "title": "Nano Banana 3",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "score": 922,
-      "comments": 467,
-      "text": "",
-      "summary": "Nano Banana 3.  점수 922, 반응 467 기준 인기 이슈입니다."
+      "source": "GitHub Repos",
+      "title": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "score": 494618,
+      "comments": 1289,
+      "text": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools 점수 494618, 반응 1289 기준 인기 이슈입니다."
     },
     {
-      "source": "Hacker News",
-      "title": "Security Update Regarding HashiCorp CI Systems",
-      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-      "score": 767,
-      "comments": 331,
-      "text": "",
-      "summary": "Security Update Regarding HashiCorp CI Systems. 점수 767, 반응 331 기준 인기 이슈입니다."
+      "source": "GitHub Repos",
+      "title": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw",
+      "score": 395929,
+      "comments": 10177,
+      "text": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+      "summary": "The AI that really does things. 점수 395929, 반응 10177 기준 인기 이슈입니다."
+    },
+    {
+      "source": "GitHub Repos",
+      "title": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "score": 335439,
+      "comments": 237,
+      "text": "An agentic skills framework & software development methodology that works.",
+      "summary": "An agentic skills framework & software development methodology that works. 점수 335439, 반응 237 기준 인기 이슈입니다."
+    },
+    {
+      "source": "GitHub Repos",
+      "title": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "score": 269635,
+      "comments": 54930,
+      "text": "The agent that grows with you",
+      "summary": "NousResearch/hermes-agent. The agent that grows with you 점수 269635, 반응 54930 기준 인기 이슈입니다."
+    },
+    {
+      "source": "GitHub Repos",
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "score": 218661,
+      "comments": 919,
+      "text": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. 점수 218661, 반응 919 기준 인기 이슈입니다."
+    },
+    {
+      "source": "GitHub Repos",
+      "title": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "score": 213582,
+      "comments": 1352,
+      "text": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. 점수 213582, 반응 1352 기준 인기 이슈입니다."
+    },
+    {
+      "source": "GitHub Repos",
+      "title": "Significant-Gravitas/AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "score": 188389,
+      "comments": 860,
+      "text": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+      "summary": "Significant-Gravitas/AutoGPT. AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. 점수 188389, 반응 860 기준 인기 이슈입니다."
+    },
+    {
+      "source": "GitHub Repos",
+      "title": "f/prompts.chat",
+      "url": "https://github.com/f/prompts.chat",
+      "score": 179686,
+      "comments": 105,
+      "text": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "summary": "Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. 점수 179686, 반응 105 기준 인기 이슈입니다."
+    },
+    {
+      "source": "GitHub Repos",
+      "title": "AUTOMATIC1111/stable-diffusion-webui",
+      "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+      "score": 165425,
+      "comments": 2511,
+      "text": "Stable Diffusion web UI",
+      "summary": "AUTOMATIC1111/stable-diffusion-webui. Stable Diffusion web UI 점수 165425, 반응 2511 기준 인기 이슈입니다."
+    },
+    {
+      "source": "GitHub Repos",
+      "title": "langgenius/dify",
+      "url": "https://github.com/langgenius/dify",
+      "score": 162738,
+      "comments": 1451,
+      "text": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "summary": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack. 점수 162738, 반응 1451 기준 인기 이슈입니다."
+    },
+    {
+      "source": "GitHub Repos",
+      "title": "open-webui/open-webui",
+      "url": "https://github.com/open-webui/open-webui",
+      "score": 160659,
+      "comments": 231,
+      "text": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+      "summary": "open-webui/open-webui. User-friendly AI Interface (Supports Ollama, OpenAI API, ...) 점수 160659, 반응 231 기준 인기 이슈입니다."
+    },
+    {
+      "source": "GitHub Repos",
+      "title": "Snailclimb/JavaGuide",
+      "url": "https://github.com/Snailclimb/JavaGuide",
+      "score": 159839,
+      "comments": 22,
+      "text": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
+      "summary": "Snailclimb/JavaGuide. Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发 점수 159839, 반응 22 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
       "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "score": 746,
-      "comments": 520,
+      "score": 1061,
+      "comments": 664,
       "text": "",
-      "summary": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”. 점수 746, 반응 520 기준 인기 이슈입니다."
+      "summary": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”. 점수 1061, 반응 664 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
-      "title": "Ask HN: I'm burned out",
-      "url": "https://news.ycombinator.com/item?id=50808749",
-      "score": 730,
-      "comments": 398,
-      "text": "I don&#x27;t think I&#x27;m alone, or at least I don&#x27;t want to think that I am, when I say that I&#x27;m equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don&#x27;t think I&#x27;ve been this burnt out in my entire career.<p>It feels that I can&#x27;t keep up. There is too much to do, too much changing, too many ideas that I want to explore and work out. Attention feels so incredibly dispersed, and at the same time, it feels that my ability to create things has gone up.<p>I can bring ideas to life with a lot more ease, but getting those ideas to people, to get any attention, get distribution, it feels like harder than ever before.<p>So, I don&#x27;t know, it feels pointless. What&#x27;s the point of me being able to create amazing software solutions, solve problems if no one wants it, if no one is really paying attention because everyone is so incredibly saturated with so much stuff that is coming, good and bad.<p>How&#x27;s everyone else coping with this? Any strategies, anything that you&#x27;re doing differently? And anyone that can relate to what I&#x27;m saying?",
-      "summary": "Ask HN: I'm burned out. I don&#x27;t think I&#x27;m alone, or at least I don&#x27;t want to think that I am, when I say that I&#x27;m equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don&#x27;t think I&#x27;ve been this burnt out in my entire career. 점수 730, 반응 398 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "The EU is sneaking Chat Control through the backdoor",
-      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-      "score": 720,
-      "comments": 287,
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "url": "https://github.com/google/anneal",
+      "score": 713,
+      "comments": 205,
       "text": "",
-      "summary": "The EU is sneaking Chat Control through the backdoor. 점수 720, 반응 287 기준 인기 이슈입니다."
+      "summary": "Anneal – Formal verification for Rust programs in Lean 4. 점수 713, 반응 205 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "State of AI, 2026",
       "url": "https://openrouter.ai/state-of-ai/2026",
-      "score": 369,
-      "comments": 131,
+      "score": 598,
+      "comments": 193,
       "text": "",
-      "summary": "State of AI, 2026.  점수 369, 반응 131 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Vega",
-      "url": "https://www.nianticspatial.com/blog/vega",
-      "score": 330,
-      "comments": 85,
-      "text": "",
-      "summary": "Vega.  점수 330, 반응 85 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "After the Lead Detonation in Iowa",
-      "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
-      "score": 313,
-      "comments": 206,
-      "text": "",
-      "summary": "After the Lead Detonation in Iowa. 점수 313, 반응 206 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Local LLM development is here?",
-      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-      "score": 291,
-      "comments": 298,
-      "text": "",
-      "summary": "Local LLM development is here?. 점수 291, 반응 298 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Frank Miller has died",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
-      "score": 276,
-      "comments": 128,
-      "text": "",
-      "summary": "Frank Miller has died. 점수 276, 반응 128 기준 인기 이슈입니다."
+      "summary": "State of AI, 2026.  점수 598, 반응 193 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
       "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "score": 264,
-      "comments": 98,
+      "score": 479,
+      "comments": 190,
       "text": "",
-      "summary": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad. 점수 264, 반응 98 기준 인기 이슈입니다."
+      "summary": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad. 점수 479, 반응 190 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
-      "title": "Life has seven secrets but I can only remember one at a time",
-      "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
-      "score": 232,
-      "comments": 84,
+      "title": "I am curious about the anti-AI motivations",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "score": 473,
+      "comments": 1196,
       "text": "",
-      "summary": "Life has seven secrets but I can only remember one at a time. 점수 232, 반응 84 기준 인기 이슈입니다."
+      "summary": "I am curious about the anti-AI motivations. 점수 473, 반응 1196 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
-      "title": "GameStop exits its entire Bitcoin position at below purchase price",
-      "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
-      "score": 188,
-      "comments": 98,
-      "text": "<a href=\"https:&#x2F;&#x2F;investor.gamestop.com&#x2F;news-releases&#x2F;news-details&#x2F;2026&#x2F;GameStop-Discloses-Third-Quarter-2026-Results&#x2F;default.aspx\" rel=\"nofollow\">https:&#x2F;&#x2F;investor.gamestop.com&#x2F;news-releases&#x2F;news-details&#x2F;202...</a>",
-      "summary": "GameStop exits its entire Bitcoin position at below purchase price. https:&#x2F;&#x2F;investor.gamestop.com&#x2F;news-releases&#x2F;news-details&#x2F;202... 점수 188, 반응 98 기준 인기 이슈입니다."
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+      "score": 450,
+      "comments": 222,
+      "text": "",
+      "summary": "Kodak Revives Microfilm for Long-Term Records Preservation. 점수 450, 반응 222 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
-      "title": "Copilot Fusion",
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "score": 175,
-      "comments": 108,
+      "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+      "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
+      "score": 423,
+      "comments": 291,
       "text": "",
-      "summary": "Copilot Fusion.  점수 175, 반응 108 기준 인기 이슈입니다."
+      "summary": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them. 점수 423, 반응 291 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
-      "title": "The War Thunder Forum Closure",
-      "url": "https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315",
-      "score": 144,
-      "comments": 242,
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta/",
+      "score": 399,
+      "comments": 146,
       "text": "",
-      "summary": "The War Thunder Forum Closure. 점수 144, 반응 242 기준 인기 이슈입니다."
+      "summary": "Theta – A foundation model trained on neural network weights directly. 점수 399, 반응 146 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "score": 332,
+      "comments": 92,
+      "text": "",
+      "summary": "The internet needs new locks. Don't let NSA pick them. 점수 332, 반응 92 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "The 10 Levels of Shader Math",
+      "url": "https://fragcoord.xyz/t/tf1bv2g5",
+      "score": 321,
+      "comments": 70,
+      "text": "",
+      "summary": "The 10 Levels of Shader Math. 점수 321, 반응 70 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+      "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+      "score": 244,
+      "comments": 80,
+      "text": "",
+      "summary": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256. 점수 244, 반응 80 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+      "score": 222,
+      "comments": 58,
+      "text": "",
+      "summary": "HashiCorp has identified unauthorized access to HCP Terraform. 점수 222, 반응 58 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Building a networking switch ASIC chip",
+      "url": "https://essenceia.github.io/projects/expresso/",
+      "score": 208,
+      "comments": 25,
+      "text": "",
+      "summary": "Building a networking switch ASIC chip. 점수 208, 반응 25 기준 인기 이슈입니다."
     }
   ],
   "topKeywords": [
     {
-      "keyword": "x27",
-      "count": 12
-    },
-    {
-      "keyword": "x2f",
-      "count": 12
-    },
-    {
-      "keyword": "feels",
-      "count": 5
-    },
-    {
-      "keyword": "don",
-      "count": 4
-    },
-    {
-      "keyword": "can",
-      "count": 4
-    },
-    {
-      "keyword": "out",
+      "keyword": "platform",
       "count": 3
     },
     {
-      "keyword": "think",
+      "keyword": "firecrawl",
       "count": 3
     },
     {
-      "keyword": "time",
+      "keyword": "self-host",
       "count": 3
     },
     {
-      "keyword": "too",
+      "keyword": "model",
       "count": 3
     },
     {
-      "keyword": "much",
+      "keyword": "prompts",
       "count": 3
     },
     {
-      "keyword": "ideas",
-      "count": 3
+      "keyword": "anything",
+      "count": 2
     },
     {
-      "keyword": "attention",
-      "count": 3
+      "keyword": "everything",
+      "count": 2
     },
     {
-      "keyword": "one",
-      "count": 3
+      "keyword": "native",
+      "count": 2
     },
     {
-      "keyword": "gamestop",
-      "count": 3
+      "keyword": "discord",
+      "count": 2
     },
     {
-      "keyword": "want",
+      "keyword": "openclaw",
+      "count": 2
+    },
+    {
+      "keyword": "any",
+      "count": 2
+    },
+    {
+      "keyword": "agentic",
+      "count": 2
+    },
+    {
+      "keyword": "infrastructure",
+      "count": 2
+    },
+    {
+      "keyword": "agents",
+      "count": 2
+    },
+    {
+      "keyword": "web",
       "count": 2
     }
   ],
