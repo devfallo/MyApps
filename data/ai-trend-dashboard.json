@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:08:29.640675+00:00",
+  "updatedAt": "2026-12-19T17:05:13.524006+00:00",
   "status": "ok",
   "count": 25,
   "errors": [
@@ -10,232 +10,248 @@
       "source": "GitHub Repos",
       "title": "morluto/rea",
       "url": "https://github.com/morluto/rea",
-      "score": 504405,
-      "comments": 1126,
+      "score": 504595,
+      "comments": 1122,
       "text": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools 점수 504405, 반응 1126 기준 인기 이슈입니다."
+      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools 점수 504595, 반응 1122 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
-      "score": 396439,
-      "comments": 10531,
+      "score": 396447,
+      "comments": 10570,
       "text": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "summary": "The AI that really does things. 점수 396439, 반응 10531 기준 인기 이슈입니다."
+      "summary": "The AI that really does things. 점수 396447, 반응 10570 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
-      "score": 340673,
+      "score": 340784,
       "comments": 242,
       "text": "An agentic skills framework & software development methodology that works.",
-      "summary": "An agentic skills framework & software development methodology that works. 점수 340673, 반응 242 기준 인기 이슈입니다."
+      "summary": "An agentic skills framework & software development methodology that works. 점수 340784, 반응 242 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "score": 274404,
-      "comments": 57718,
+      "score": 274491,
+      "comments": 57764,
       "text": "The agent that grows with you",
-      "summary": "NousResearch/hermes-agent. The agent that grows with you 점수 274404, 반응 57718 기준 인기 이슈입니다."
+      "summary": "NousResearch/hermes-agent. The agent that grows with you 점수 274491, 반응 57764 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
-      "score": 221851,
-      "comments": 1023,
+      "score": 221915,
+      "comments": 1024,
       "text": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. 점수 221851, 반응 1023 기준 인기 이슈입니다."
+      "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. 점수 221915, 반응 1024 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
-      "score": 214643,
-      "comments": 1144,
+      "score": 214670,
+      "comments": 1145,
       "text": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. 점수 214643, 반응 1144 기준 인기 이슈입니다."
+      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. 점수 214670, 반응 1145 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "score": 188613,
-      "comments": 852,
+      "score": 188616,
+      "comments": 850,
       "text": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "summary": "Significant-Gravitas/AutoGPT. AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. 점수 188613, 반응 852 기준 인기 이슈입니다."
+      "summary": "Significant-Gravitas/AutoGPT. AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. 점수 188616, 반응 850 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "f/prompts.chat",
       "url": "https://github.com/f/prompts.chat",
-      "score": 180355,
+      "score": 180375,
       "comments": 111,
       "text": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "summary": "Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. 점수 180355, 반응 111 기준 인기 이슈입니다."
+      "summary": "Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. 점수 180375, 반응 111 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "AUTOMATIC1111/stable-diffusion-webui",
       "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
-      "score": 165426,
+      "score": 165429,
       "comments": 2513,
       "text": "Stable Diffusion web UI",
-      "summary": "AUTOMATIC1111/stable-diffusion-webui. Stable Diffusion web UI 점수 165426, 반응 2513 기준 인기 이슈입니다."
+      "summary": "AUTOMATIC1111/stable-diffusion-webui. Stable Diffusion web UI 점수 165429, 반응 2513 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "langgenius/dify",
       "url": "https://github.com/langgenius/dify",
-      "score": 163332,
-      "comments": 1650,
+      "score": 163344,
+      "comments": 1657,
       "text": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "summary": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack. 점수 163332, 반응 1650 기준 인기 이슈입니다."
+      "summary": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack. 점수 163344, 반응 1657 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "open-webui/open-webui",
       "url": "https://github.com/open-webui/open-webui",
-      "score": 161481,
-      "comments": 180,
+      "score": 161500,
+      "comments": 172,
       "text": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-      "summary": "open-webui/open-webui. User-friendly AI Interface (Supports Ollama, OpenAI API, ...) 점수 161481, 반응 180 기준 인기 이슈입니다."
+      "summary": "open-webui/open-webui. User-friendly AI Interface (Supports Ollama, OpenAI API, ...) 점수 161500, 반응 172 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "Snailclimb/JavaGuide",
       "url": "https://github.com/Snailclimb/JavaGuide",
-      "score": 159922,
+      "score": 159923,
       "comments": 23,
       "text": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
-      "summary": "Snailclimb/JavaGuide. Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发 점수 159922, 반응 23 기준 인기 이슈입니다."
+      "summary": "Snailclimb/JavaGuide. Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发 점수 159923, 반응 23 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "Anna's Archive Torrent Swarm Triage",
       "url": "https://project-elyx.github.io/ATor/",
-      "score": 1228,
-      "comments": 333,
+      "score": 1372,
+      "comments": 357,
       "text": "",
-      "summary": "Anna's Archive Torrent Swarm Triage. 점수 1228, 반응 333 기준 인기 이슈입니다."
+      "summary": "Anna's Archive Torrent Swarm Triage. 점수 1372, 반응 357 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "Gemini Helium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "score": 725,
-      "comments": 591,
+      "score": 776,
+      "comments": 631,
       "text": "",
-      "summary": "Gemini Helium.  점수 725, 반응 591 기준 인기 이슈입니다."
+      "summary": "Gemini Helium.  점수 776, 반응 631 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "Anthropic's Rattle Language",
       "url": "https://github.com/anthropics/rattle",
-      "score": 690,
-      "comments": 401,
+      "score": 755,
+      "comments": 418,
       "text": "",
-      "summary": "Anthropic's Rattle Language. 점수 690, 반응 401 기준 인기 이슈입니다."
+      "summary": "Anthropic's Rattle Language. 점수 755, 반응 418 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "url": "https://news.ycombinator.com/item?id=50962809",
+      "score": 731,
+      "comments": 221,
+      "text": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and refused to provide a secure KYC upload link. After I submitted the ID and bank card photos - matching the exact legal name of the Registered Name Holder (RNH) and domain administrator - Wix still refused to unlock the account or provide the Auth Code (EPP code).\nI filed an ICANN complaint, but responses arrive only once every two-three weeks and repeatedly request additional evidence that the Auth Code was requested from Wix.<p>_Wix is now stating that because the transaction was refunded, the domain is no longer my property and belongs to Wix._<p>Has anyone resolved a similar registrar lockout issue?",
+      "summary": "Wix refunded my com domain transfer, locked my account, and now claims ownership. I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. 점수 731, 반응 221 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "Muse Glimmer 1.5",
       "url": "https://dev.meta.ai/models/muse-glimmer",
-      "score": 582,
-      "comments": 177,
+      "score": 679,
+      "comments": 198,
       "text": "<a href=\"https:&#x2F;&#x2F;huggingface.co&#x2F;meta-models&#x2F;Muse-Glimmer-1.5-30B\" rel=\"nofollow\">https:&#x2F;&#x2F;huggingface.co&#x2F;meta-models&#x2F;Muse-Glimmer-1.5-30B</a>",
-      "summary": "https:&#x2F;&#x2F;huggingface.co&#x2F;meta-models&#x2F;Muse-Glimmer-1.5-30B 점수 582, 반응 177 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "score": 553,
-      "comments": 581,
-      "text": "",
-      "summary": "Expanding our safeguards on AI research. 점수 553, 반응 581 기준 인기 이슈입니다."
+      "summary": "https:&#x2F;&#x2F;huggingface.co&#x2F;meta-models&#x2F;Muse-Glimmer-1.5-30B 점수 679, 반응 198 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "GTA VI Now Playable at 30 FPS on Linux",
       "url": "https://portwatch-vi.xyz/",
-      "score": 490,
-      "comments": 429,
+      "score": 631,
+      "comments": 567,
       "text": "",
-      "summary": "GTA VI Now Playable at 30 FPS on Linux. 점수 490, 반응 429 기준 인기 이슈입니다."
+      "summary": "GTA VI Now Playable at 30 FPS on Linux. 점수 631, 반응 567 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "score": 486,
-      "comments": 123,
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "score": 604,
+      "comments": 218,
       "text": "",
-      "summary": "Three bugs in Anthropic's verified Rattle parser. 점수 486, 반응 123 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "GPT‑Live‑1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "score": 445,
-      "comments": 201,
-      "text": "",
-      "summary": "GPT‑Live‑1.2 with full-duplex video. 점수 445, 반응 201 기준 인기 이슈입니다."
+      "summary": "Anthropic is becoming one of the greatest threats to scientific freedom. 점수 604, 반응 218 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "New versions of CockroachDB are going to be closed source",
       "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
-      "score": 374,
-      "comments": 224,
+      "score": 424,
+      "comments": 255,
       "text": "",
-      "summary": "New versions of CockroachDB are going to be closed source. 점수 374, 반응 224 기준 인기 이슈입니다."
+      "summary": "New versions of CockroachDB are going to be closed source. 점수 424, 반응 255 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
       "url": "https://github.com/V3sr/chonk.cpp",
-      "score": 319,
-      "comments": 100,
+      "score": 383,
+      "comments": 110,
       "text": "",
-      "summary": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B). 점수 319, 반응 100 기준 인기 이슈입니다."
+      "summary": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B). 점수 383, 반응 110 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
-      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-      "url": "https://github.com/emberian/swarmholler",
-      "score": 312,
-      "comments": 22,
-      "text": "<i>&quot;Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal.<p>When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and check the result against the catalog hash. For papers with a DOI, it can also look for an open-access PDF via OpenAlex.&quot;</i>",
-      "summary": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline. &quot;Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. 점수 312, 반응 22 기준 인기 이슈입니다."
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "score": 365,
+      "comments": 223,
+      "text": "",
+      "summary": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook. 점수 365, 반응 223 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
-      "title": "Bongo Cat",
-      "url": "https://bongo.cat/",
-      "score": 311,
-      "comments": 57,
-      "text": "",
-      "summary": "Bongo Cat.  점수 311, 반응 57 기준 인기 이슈입니다."
+      "title": "Ask HN: How can one help improve open models?",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "score": 365,
+      "comments": 131,
+      "text": "in the wake of anthropic&#x27;s restrictions on pretraining research, i am curious, how can one help improve open models?",
+      "summary": "Ask HN: How can one help improve open models?. in the wake of anthropic&#x27;s restrictions on pretraining research, i am curious, how can one help improve open models? 점수 365, 반응 131 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
-      "title": "The Future of Libjpeg-Turbo",
-      "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
-      "score": 303,
-      "comments": 132,
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "score": 334,
+      "comments": 127,
       "text": "",
-      "summary": "The Future of Libjpeg-Turbo. 점수 303, 반응 132 기준 인기 이슈입니다."
+      "summary": "Redis confirms GitHub breach: Hijacked accounts hit signing key. 점수 334, 반응 127 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "The Wastefulness of Tech",
+      "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+      "score": 268,
+      "comments": 187,
+      "text": "",
+      "summary": "The Wastefulness of Tech. 점수 268, 반응 187 기준 인기 이슈입니다."
     }
   ],
   "topKeywords": [
     {
+      "keyword": "wix",
+      "count": 8
+    },
+    {
       "keyword": "x2f",
       "count": 8
+    },
+    {
+      "keyword": "one",
+      "count": 5
+    },
+    {
+      "keyword": "domain",
+      "count": 5
+    },
+    {
+      "keyword": "code",
+      "count": 4
     },
     {
       "keyword": "https",
@@ -258,40 +274,24 @@
       "count": 3
     },
     {
-      "keyword": "anna",
+      "keyword": "open",
       "count": 3
     },
     {
-      "keyword": "archive",
+      "keyword": "anthropic",
       "count": 3
     },
     {
-      "keyword": "swarmholler",
+      "keyword": "refunded",
       "count": 3
     },
     {
-      "keyword": "search",
+      "keyword": "transfer",
       "count": 3
     },
     {
-      "keyword": "can",
+      "keyword": "account",
       "count": 3
-    },
-    {
-      "keyword": "anything",
-      "count": 2
-    },
-    {
-      "keyword": "everything",
-      "count": 2
-    },
-    {
-      "keyword": "native",
-      "count": 2
-    },
-    {
-      "keyword": "discord",
-      "count": 2
     }
   ],
   "meta": {
