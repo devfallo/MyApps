@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T23:42:34.951947+00:00",
+  "updatedAt": "2026-12-19T05:13:37.916894+00:00",
   "status": "ok",
   "count": 25,
   "errors": [
@@ -10,272 +10,236 @@
       "source": "GitHub Repos",
       "title": "morluto/rea",
       "url": "https://github.com/morluto/rea",
-      "score": 503960,
-      "comments": 1080,
+      "score": 504106,
+      "comments": 1088,
       "text": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools 점수 503960, 반응 1080 기준 인기 이슈입니다."
+      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools 점수 504106, 반응 1088 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
-      "score": 396414,
-      "comments": 10555,
+      "score": 396424,
+      "comments": 10561,
       "text": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "summary": "The AI that really does things. 점수 396414, 반응 10555 기준 인기 이슈입니다."
+      "summary": "The AI that really does things. 점수 396424, 반응 10561 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
-      "score": 340419,
-      "comments": 241,
+      "score": 340520,
+      "comments": 242,
       "text": "An agentic skills framework & software development methodology that works.",
-      "summary": "An agentic skills framework & software development methodology that works. 점수 340419, 반응 241 기준 인기 이슈입니다."
+      "summary": "An agentic skills framework & software development methodology that works. 점수 340520, 반응 242 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "score": 274261,
-      "comments": 57674,
+      "score": 274330,
+      "comments": 57729,
       "text": "The agent that grows with you",
-      "summary": "NousResearch/hermes-agent. The agent that grows with you 점수 274261, 반응 57674 기준 인기 이슈입니다."
+      "summary": "NousResearch/hermes-agent. The agent that grows with you 점수 274330, 반응 57729 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
-      "score": 221720,
+      "score": 221764,
       "comments": 1021,
       "text": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. 점수 221720, 반응 1021 기준 인기 이슈입니다."
+      "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. 점수 221764, 반응 1021 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
-      "score": 214603,
-      "comments": 1135,
+      "score": 214618,
+      "comments": 1137,
       "text": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. 점수 214603, 반응 1135 기준 인기 이슈입니다."
+      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. 점수 214618, 반응 1137 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "score": 188613,
-      "comments": 832,
+      "score": 188609,
+      "comments": 834,
       "text": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "summary": "Significant-Gravitas/AutoGPT. AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. 점수 188613, 반응 832 기준 인기 이슈입니다."
+      "summary": "Significant-Gravitas/AutoGPT. AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. 점수 188609, 반응 834 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "f/prompts.chat",
       "url": "https://github.com/f/prompts.chat",
-      "score": 180329,
-      "comments": 109,
+      "score": 180338,
+      "comments": 110,
       "text": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "summary": "Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. 점수 180329, 반응 109 기준 인기 이슈입니다."
+      "summary": "Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. 점수 180338, 반응 110 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "AUTOMATIC1111/stable-diffusion-webui",
       "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
-      "score": 165429,
+      "score": 165423,
       "comments": 2514,
       "text": "Stable Diffusion web UI",
-      "summary": "AUTOMATIC1111/stable-diffusion-webui. Stable Diffusion web UI 점수 165429, 반응 2514 기준 인기 이슈입니다."
+      "summary": "AUTOMATIC1111/stable-diffusion-webui. Stable Diffusion web UI 점수 165423, 반응 2514 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "langgenius/dify",
       "url": "https://github.com/langgenius/dify",
-      "score": 163294,
-      "comments": 1641,
+      "score": 163312,
+      "comments": 1648,
       "text": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "summary": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack. 점수 163294, 반응 1641 기준 인기 이슈입니다."
+      "summary": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack. 점수 163312, 반응 1648 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "open-webui/open-webui",
       "url": "https://github.com/open-webui/open-webui",
-      "score": 161456,
-      "comments": 186,
+      "score": 161466,
+      "comments": 188,
       "text": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-      "summary": "open-webui/open-webui. User-friendly AI Interface (Supports Ollama, OpenAI API, ...) 점수 161456, 반응 186 기준 인기 이슈입니다."
+      "summary": "open-webui/open-webui. User-friendly AI Interface (Supports Ollama, OpenAI API, ...) 점수 161466, 반응 188 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "Snailclimb/JavaGuide",
       "url": "https://github.com/Snailclimb/JavaGuide",
-      "score": 159919,
+      "score": 159918,
       "comments": 23,
       "text": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
-      "summary": "Snailclimb/JavaGuide. Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发 점수 159919, 반응 23 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Long Live Anna's Archive",
-      "url": "https://murugappan.com/long-live-annas-archive/",
-      "score": 1095,
-      "comments": 298,
-      "text": "",
-      "summary": "Long Live Anna's Archive. 점수 1095, 반응 298 기준 인기 이슈입니다."
+      "summary": "Snailclimb/JavaGuide. Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发 점수 159918, 반응 23 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "Anna's Archive Torrent Swarm Triage",
       "url": "https://project-elyx.github.io/ATor/",
-      "score": 793,
-      "comments": 247,
+      "score": 981,
+      "comments": 291,
       "text": "",
-      "summary": "Anna's Archive Torrent Swarm Triage. 점수 793, 반응 247 기준 인기 이슈입니다."
+      "summary": "Anna's Archive Torrent Swarm Triage. 점수 981, 반응 291 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "Gemini Helium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "score": 568,
-      "comments": 464,
+      "score": 644,
+      "comments": 533,
       "text": "",
-      "summary": "Gemini Helium.  점수 568, 반응 464 기준 인기 이슈입니다."
+      "summary": "Gemini Helium.  점수 644, 반응 533 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "Anthropic's Rattle Language",
       "url": "https://github.com/anthropics/rattle",
-      "score": 527,
-      "comments": 336,
+      "score": 611,
+      "comments": 371,
       "text": "",
-      "summary": "Anthropic's Rattle Language. 점수 527, 반응 336 기준 인기 이슈입니다."
+      "summary": "Anthropic's Rattle Language. 점수 611, 반응 371 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
-      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "title": "Lies, damned lies, and AI benchmarks",
       "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "score": 454,
-      "comments": 170,
+      "score": 512,
+      "comments": 179,
       "text": "",
-      "summary": "Lies, Damned Lies, and AI Benchmarks. 점수 454, 반응 170 기준 인기 이슈입니다."
+      "summary": "Lies, damned lies, and AI benchmarks. 점수 512, 반응 179 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "GPT‑Live‑1.2 with full-duplex video",
       "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "score": 372,
-      "comments": 163,
+      "score": 421,
+      "comments": 191,
       "text": "",
-      "summary": "GPT‑Live‑1.2 with full-duplex video. 점수 372, 반응 163 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
-      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-      "score": 312,
-      "comments": 64,
-      "text": "",
-      "summary": "British tax agency was hacked and never told 8.5M people their data was stolen. 점수 312, 반응 64 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Ask HN: Should HN have its own /meet page?",
-      "url": "https://news.ycombinator.com/item?id=50950472",
-      "score": 307,
-      "comments": 133,
-      "text": "meet.hn creator here.<p>With meet.hn trending again (<a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50947153\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50947153</a>), I&#x27;d like to discuss adding &#x2F;meet to HN itself again.<p>When I reached out to dang back in September 2024, he said that he was &quot;open to the idea long-term&quot;.<p>This was important to me then and it&#x27;s even more important now imho.<p>With the AI boom, ideas matter more than ever and the stimulation that comes from interacting with others is key to finding good ones. Meeting new, interesting people is part of that.<p>I seriously think the world is missing out just because HN doesn&#x27;t have &#x2F;meet.<p>For example, here is a comment where Zapier co-founders mention meeting through a website similar to meet.hn: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=41544105\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=41544105</a><p>I&#x27;m not aware of every meetup but I&#x27;m sure there are plenty more examples.",
-      "summary": "Ask HN: Should HN have its own /meet page?. meet.hn creator here. With meet.hn trending again ( https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50947153 ), I&#x27;d like to discuss adding &#x2F;meet to HN itself again. 점수 307, 반응 133 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Contabo got pwned. How bad is it? They'd like to know too",
-      "url": "https://chalmovsky.com/posts/contabo",
-      "score": 305,
-      "comments": 78,
-      "text": "",
-      "summary": "They'd like to know too. 점수 305, 반응 78 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "The Future of Libjpeg-Turbo",
-      "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
-      "score": 237,
-      "comments": 112,
-      "text": "",
-      "summary": "The Future of Libjpeg-Turbo. 점수 237, 반응 112 기준 인기 이슈입니다."
+      "summary": "GPT‑Live‑1.2 with full-duplex video. 점수 421, 반응 191 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "Muse Glimmer 1.5",
       "url": "https://dev.meta.ai/models/muse-glimmer",
-      "score": 194,
-      "comments": 60,
+      "score": 417,
+      "comments": 130,
       "text": "<a href=\"https:&#x2F;&#x2F;huggingface.co&#x2F;meta-models&#x2F;Muse-Glimmer-1.5-30B\" rel=\"nofollow\">https:&#x2F;&#x2F;huggingface.co&#x2F;meta-models&#x2F;Muse-Glimmer-1.5-30B</a>",
-      "summary": "https:&#x2F;&#x2F;huggingface.co&#x2F;meta-models&#x2F;Muse-Glimmer-1.5-30B 점수 194, 반응 60 기준 인기 이슈입니다."
+      "summary": "https:&#x2F;&#x2F;huggingface.co&#x2F;meta-models&#x2F;Muse-Glimmer-1.5-30B 점수 417, 반응 130 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
-      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-      "url": "https://github.com/emberian/swarmholler",
-      "score": 176,
-      "comments": 11,
-      "text": "<i>&quot;Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal.<p>When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and check the result against the catalog hash. For papers with a DOI, it can also look for an open-access PDF via OpenAlex.&quot;</i>",
-      "summary": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline. &quot;Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. 점수 176, 반응 11 기준 인기 이슈입니다."
+      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "score": 412,
+      "comments": 78,
+      "text": "",
+      "summary": "British tax agency was hacked and never told 8.5M people their data was stolen. 점수 412, 반응 78 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "score": 382,
+      "comments": 90,
+      "text": "",
+      "summary": "Three bugs in Anthropic's verified Rattle parser. 점수 382, 반응 90 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "url": "https://portwatch-vi.xyz/",
+      "score": 305,
+      "comments": 283,
+      "text": "",
+      "summary": "GTA VI Now Playable at 30 FPS on Linux. 점수 305, 반응 283 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "New versions of CockroachDB are going to be closed source",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "score": 277,
+      "comments": 181,
+      "text": "",
+      "summary": "New versions of CockroachDB are going to be closed source. 점수 277, 반응 181 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "The Future of Libjpeg-Turbo",
+      "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+      "score": 271,
+      "comments": 117,
+      "text": "",
+      "summary": "The Future of Libjpeg-Turbo. 점수 271, 반응 117 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
       "url": "https://github.com/V3sr/chonk.cpp",
-      "score": 162,
-      "comments": 61,
+      "score": 253,
+      "comments": 82,
       "text": "",
-      "summary": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B). 점수 162, 반응 61 기준 인기 이슈입니다."
+      "summary": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B). 점수 253, 반응 82 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "url": "https://github.com/emberian/swarmholler",
+      "score": 251,
+      "comments": 18,
+      "text": "<i>&quot;Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal.<p>When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and check the result against the catalog hash. For papers with a DOI, it can also look for an open-access PDF via OpenAlex.&quot;</i>",
+      "summary": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline. &quot;Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. 점수 251, 반응 18 기준 인기 이슈입니다."
     }
   ],
   "topKeywords": [
     {
       "keyword": "x2f",
-      "count": 22
+      "count": 8
     },
     {
       "keyword": "https",
-      "count": 7
-    },
-    {
-      "keyword": "meet",
-      "count": 6
-    },
-    {
-      "keyword": "x27",
-      "count": 5
-    },
-    {
-      "keyword": "anna",
-      "count": 4
-    },
-    {
-      "keyword": "archive",
-      "count": 4
-    },
-    {
-      "keyword": "news",
-      "count": 4
-    },
-    {
-      "keyword": "ycombinator",
-      "count": 4
-    },
-    {
-      "keyword": "com",
-      "count": 4
-    },
-    {
-      "keyword": "item",
-      "count": 4
-    },
-    {
-      "keyword": "quot",
-      "count": 4
+      "count": 3
     },
     {
       "keyword": "platform",
@@ -292,6 +256,42 @@
     {
       "keyword": "prompts",
       "count": 3
+    },
+    {
+      "keyword": "anna",
+      "count": 3
+    },
+    {
+      "keyword": "archive",
+      "count": 3
+    },
+    {
+      "keyword": "swarmholler",
+      "count": 3
+    },
+    {
+      "keyword": "search",
+      "count": 3
+    },
+    {
+      "keyword": "can",
+      "count": 3
+    },
+    {
+      "keyword": "anything",
+      "count": 2
+    },
+    {
+      "keyword": "everything",
+      "count": 2
+    },
+    {
+      "keyword": "native",
+      "count": 2
+    },
+    {
+      "keyword": "discord",
+      "count": 2
     }
   ],
   "meta": {
