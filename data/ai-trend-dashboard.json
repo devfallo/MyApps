@@ -1,146 +1,235 @@
 {
-  "updatedAt": "2026-12-25T05:59:56.599866+00:00",
+  "updatedAt": "2026-12-25T13:47:38.284074+00:00",
   "status": "ok",
-  "count": 15,
+  "count": 25,
   "errors": [
-    "fetch_github_hot: HTTP Error 403: rate limit exceeded",
     "fetch_reddit: HTTP Error 403: Blocked"
   ],
   "highlights": [
     {
-      "source": "Hacker News",
-      "title": "Shellvetica",
-      "url": "https://eieio.games/shellvetica/",
-      "score": 1364,
-      "comments": 165,
-      "text": "",
-      "summary": "Shellvetica.  점수 1364, 반응 165 기준 인기 이슈입니다."
+      "source": "GitHub Repos",
+      "title": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "score": 510433,
+      "comments": 1178,
+      "text": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools 점수 510433, 반응 1178 기준 인기 이슈입니다."
+    },
+    {
+      "source": "GitHub Repos",
+      "title": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw",
+      "score": 396782,
+      "comments": 10158,
+      "text": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+      "summary": "The AI that really does things. 점수 396782, 반응 10158 기준 인기 이슈입니다."
+    },
+    {
+      "source": "GitHub Repos",
+      "title": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "score": 343545,
+      "comments": 255,
+      "text": "An agentic skills framework & software development methodology that works.",
+      "summary": "An agentic skills framework & software development methodology that works. 점수 343545, 반응 255 기준 인기 이슈입니다."
+    },
+    {
+      "source": "GitHub Repos",
+      "title": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "score": 276123,
+      "comments": 59037,
+      "text": "The agent that grows with you",
+      "summary": "NousResearch/hermes-agent. The agent that grows with you 점수 276123, 반응 59037 기준 인기 이슈입니다."
+    },
+    {
+      "source": "GitHub Repos",
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "score": 223896,
+      "comments": 1122,
+      "text": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. 점수 223896, 반응 1122 기준 인기 이슈입니다."
+    },
+    {
+      "source": "GitHub Repos",
+      "title": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "score": 215504,
+      "comments": 1158,
+      "text": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. 점수 215504, 반응 1158 기준 인기 이슈입니다."
+    },
+    {
+      "source": "GitHub Repos",
+      "title": "Significant-Gravitas/AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "score": 188724,
+      "comments": 780,
+      "text": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+      "summary": "Significant-Gravitas/AutoGPT. AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. 점수 188724, 반응 780 기준 인기 이슈입니다."
+    },
+    {
+      "source": "GitHub Repos",
+      "title": "f/prompts.chat",
+      "url": "https://github.com/f/prompts.chat",
+      "score": 181474,
+      "comments": 124,
+      "text": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "summary": "Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. 점수 181474, 반응 124 기준 인기 이슈입니다."
+    },
+    {
+      "source": "GitHub Repos",
+      "title": "AUTOMATIC1111/stable-diffusion-webui",
+      "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+      "score": 165506,
+      "comments": 2519,
+      "text": "Stable Diffusion web UI",
+      "summary": "AUTOMATIC1111/stable-diffusion-webui. Stable Diffusion web UI 점수 165506, 반응 2519 기준 인기 이슈입니다."
+    },
+    {
+      "source": "GitHub Repos",
+      "title": "langgenius/dify",
+      "url": "https://github.com/langgenius/dify",
+      "score": 163703,
+      "comments": 1711,
+      "text": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "summary": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack. 점수 163703, 반응 1711 기준 인기 이슈입니다."
+    },
+    {
+      "source": "GitHub Repos",
+      "title": "open-webui/open-webui",
+      "url": "https://github.com/open-webui/open-webui",
+      "score": 162039,
+      "comments": 283,
+      "text": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+      "summary": "open-webui/open-webui. User-friendly AI Interface (Supports Ollama, OpenAI API, ...) 점수 162039, 반응 283 기준 인기 이슈입니다."
+    },
+    {
+      "source": "GitHub Repos",
+      "title": "Snailclimb/JavaGuide",
+      "url": "https://github.com/Snailclimb/JavaGuide",
+      "score": 159992,
+      "comments": 11,
+      "text": "从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 AI 编程。",
+      "summary": "Snailclimb/JavaGuide. 从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 AI 编程。 점수 159992, 반응 11 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "Open-source AI backers are organizing for a Washington fight",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "score": 1318,
-      "comments": 454,
+      "score": 1725,
+      "comments": 614,
       "text": "",
-      "summary": "Open-source AI backers are organizing for a Washington fight. 점수 1318, 반응 454 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "score": 1153,
-      "comments": 708,
-      "text": "",
-      "summary": "Jensen Huang says Nvidia will now be a frontier AI model company. 점수 1153, 반응 708 기준 인기 이슈입니다."
+      "summary": "Open-source AI backers are organizing for a Washington fight. 점수 1725, 반응 614 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "Tell HN: Merry Christmas",
       "url": "https://news.ycombinator.com/item?id=51039205",
-      "score": 1138,
-      "comments": 360,
+      "score": 1473,
+      "comments": 427,
       "text": "<p><pre><code>  Virtual UM66T -- melody ROM dump (reconstruction)\n  Source: Ken Shirriff, &#x27;Reverse-engineering a tiny 1980s chip that plays Christmas tunes&#x27;\n  Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half)\n\n  w00: 000100  START&#x2F;loop code             \n  w01: 011100  E5  eighth                  Jingle Bells\n  w02: 011100  E5  eighth                  \n  w03: 011101  E5  quarter                 \n  w04: 011100  E5  eighth                  \n  w05: 011100  E5  eighth                  \n  w06: 011101  E5  quarter                 \n  w07: 011100  E5  eighth                  \n  w08: 100100  G5  eighth                  \n  w09: 010100  C5  eighth                  \n  w10: 011000  D5  eighth                  \n  w11: 011110  E5  half                    \n  w12: 100000  F5  eighth                  \n  w13: 100000  F5  eighth                  \n  w14: 100000  F5  eighth                  \n  w15: 100001  F5  quarter                 \n  w16: 100000  F5  eighth                  \n  w17: 011100  E5  eighth                  \n  w18: 011101  E5  quarter                 \n  w19: 011100  E5  eighth                  \n  w20: 011000  D5  eighth                  \n  w21: 011001  D5  quarter                 \n  w22: 011100  E5  eighth                  \n  w23: 011001  D5  quarter                 \n  w24: 100110  G5  half                    \n\n  w25: 001000  G4  eighth                  Santa Claus Is Coming to Town\n  w26: 001000  G4  eighth                  \n  w27: 011100  E5  eighth                  \n  w28: 100000  F5  eighth                  \n  w29: 100101  G5  quarter                 \n  w30: 001100  A4  eighth                  \n  w31: 001100  A4  eighth                  \n  w32: 100000  F5  eighth                  \n  w33: 100100  G5  eighth                  \n  w34: 101001  A5  quarter                 \n  w35: 010000  B4  eighth                  \n  w36: 010000  B4  eighth                  \n  w37: 100100  G5  eighth                  \n  w38: 101000  A5  eighth                  \n  w39: 101101  B5  quarter                 \n  w40: 110010  C6  half                    \n\n  w41: 010101  C5  quarter                 We Wish You a Merry Christmas\n  w42: 100000  F5  eighth                  \n  w43: 100000  F5  eighth                  \n  w44: 100100  G5  eighth                  \n  w45: 100000  F5  eighth                  \n  w46: 011100  E5  eighth                  \n  w47: 011001  D5  quarter                 \n  w48: 011001  D5  quarter                 \n  w49: 010101  C5  quarter                 \n  w50: 100000  F5  eighth                  \n  w51: 100000  F5  eighth                  \n  w52: 100100  G5  eighth                  \n  w53: 100000  F5  eighth                  \n  w54: 011100  E5  eighth                  \n  w55: 011101  E5  quarter                 \n  w56: 011101  E5  quarter                 \n  w57: 100100  G5  eighth                  \n  w58: 100100  G5  eighth                  \n  w59: 101000  A5  eighth                  \n  w60: 100100  G5  eighth                  \n  w61: 100000  F5  eighth                  \n  w62: 011110  E5  half                    \n  w63: 000100  START&#x2F;loop code             (loop back)\n\n  Scale ROM (reconstructed; N = LFSR shifts, f = 32768&#x2F;N):\n    code  note     start    N    f_out  cents off\n  000010    G4 1001010   84   390.1      -8.4\n  000011    A4 0000101   74   442.8     +11.0\n  000100    B4 0100011   66   496.5      +9.1\n  000101    C5 0100100   63   520.1     -10.4\n  000110    D5 0110110   56   585.1      -6.5\n  000111    E5 1011010   50   655.4     -10.3\n  001000    F5 1111011   47   697.2      -3.1\n  001001    G5 0011011   42   780.2      -8.4\n  001010    A5 1011000   37   885.6     +11.0\n  001011    B5 0100101   33   993.0      +9.1\n  001100    C6 1101001   31  1057.0     +17.3</code></pre>",
-      "summary": "Tell HN: Merry Christmas. Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, &#x27;Reverse-engineering a tiny 1980s chip that plays Christmas tunes&#x27; Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START&#x2F;loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eighth w03: 011101 E5 quarter w04: 011100 E5 eighth w05: 011100 E5 eighth w06: 011101 E5 quarter w07: 011100 E5 eighth w08: 100100 G5 eighth w09: 010100 C5 eighth w10: 011000 D5 eighth w11: 011110 E5 half w12: 100000 F5 eighth w13: 100000 F5 eighth w14: 100000 F5 eighth w15: 100001 F5 quarter w16: 100000 F5 eighth w17: 011100 E5 eighth w18: 011101 E5 quarter w19: 011100 E5 eighth w20: 011000 D5 eighth w21: 011001 D5 quarter w22: 011100 E5 eighth w23: 011001 D5 quarter w24: 100110 G5 half w25: 001000 G4 eighth Santa Claus Is Coming to Town w26: 001000 G4 eighth w27: 011100 E5 eighth w28: 100000 F5 eighth w29: 100101 G5 quarter w30: 001100 A4 eighth w31: 001100 A4 eighth w32: 100000 F5 eighth w33: 100100 G5 eighth w34: 101001 A5 quarter w35: 010000 B4 eighth w36: 010000 B4 eighth w37: 100100 G5 eighth w38: 101000 A5 eighth w39: 101101 B5 quarter w40: 110010 C6 half w41: 010101 C5 quarter We Wish You a Merry Christmas w42: 100000 F5 eighth w43: 100000 F5 eighth w44: 100100 G5 eighth w45: 100000 F5 eighth w46: 011100 E5 eighth w47: 011001 D5 quarter w48: 011001 D5 quarter w49: 010101 C5 quarter w50: 100000 F5 eighth w51: 100000 F5 eighth w52: 100100 G5 eighth w53: 100000 F5 eighth w54: 011100 E5 eighth w55: 011101 E5 quarter w56: 011101 E5 quarter w57: 100100 G5 eighth w58: 100100 G5 eighth w59: 101000 A5 eighth w60: 100100 G5 eighth w61: 100000 F5 eighth w62: 011110 E5 half w63: 000100 START&#x2F;loop code (loop back) Scale ROM (reconstructed; N = LFSR shifts, f = 32768&#x2F;N): code note start N f_out cents off 000010 G4 1001010 84 390.1 -8.4 000011 A4 0000101 74 442.8 +11.0 000100 B4 0100011 66 496.5 +9.1 000101 C5 0100100 63 520.1 -10.4 000110 D5 0110110 56 585.1 -6.5 000111 E5 1011010 50 655.4 -10.3 001000 F5 1111011 47 697.2 -3.1 001001 G5 0011011 42 780.2 -8.4 001010 A5 1011000 37 885.6 +11.0 001011 B5 0100101 33 993.0 +9.1 001100 C6 1101001 31 1057.0 +17.3 점수 1138, 반응 360 기준 인기 이슈입니다."
+      "summary": "Tell HN: Merry Christmas. Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, &#x27;Reverse-engineering a tiny 1980s chip that plays Christmas tunes&#x27; Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START&#x2F;loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eighth w03: 011101 E5 quarter w04: 011100 E5 eighth w05: 011100 E5 eighth w06: 011101 E5 quarter w07: 011100 E5 eighth w08: 100100 G5 eighth w09: 010100 C5 eighth w10: 011000 D5 eighth w11: 011110 E5 half w12: 100000 F5 eighth w13: 100000 F5 eighth w14: 100000 F5 eighth w15: 100001 F5 quarter w16: 100000 F5 eighth w17: 011100 E5 eighth w18: 011101 E5 quarter w19: 011100 E5 eighth w20: 011000 D5 eighth w21: 011001 D5 quarter w22: 011100 E5 eighth w23: 011001 D5 quarter w24: 100110 G5 half w25: 001000 G4 eighth Santa Claus Is Coming to Town w26: 001000 G4 eighth w27: 011100 E5 eighth w28: 100000 F5 eighth w29: 100101 G5 quarter w30: 001100 A4 eighth w31: 001100 A4 eighth w32: 100000 F5 eighth w33: 100100 G5 eighth w34: 101001 A5 quarter w35: 010000 B4 eighth w36: 010000 B4 eighth w37: 100100 G5 eighth w38: 101000 A5 eighth w39: 101101 B5 quarter w40: 110010 C6 half w41: 010101 C5 quarter We Wish You a Merry Christmas w42: 100000 F5 eighth w43: 100000 F5 eighth w44: 100100 G5 eighth w45: 100000 F5 eighth w46: 011100 E5 eighth w47: 011001 D5 quarter w48: 011001 D5 quarter w49: 010101 C5 quarter w50: 100000 F5 eighth w51: 100000 F5 eighth w52: 100100 G5 eighth w53: 100000 F5 eighth w54: 011100 E5 eighth w55: 011101 E5 quarter w56: 011101 E5 quarter w57: 100100 G5 eighth w58: 100100 G5 eighth w59: 101000 A5 eighth w60: 100100 G5 eighth w61: 100000 F5 eighth w62: 011110 E5 half w63: 000100 START&#x2F;loop code (loop back) Scale ROM (reconstructed; N = LFSR shifts, f = 32768&#x2F;N): code note start N f_out cents off 000010 G4 1001010 84 390.1 -8.4 000011 A4 0000101 74 442.8 +11.0 000100 B4 0100011 66 496.5 +9.1 000101 C5 0100100 63 520.1 -10.4 000110 D5 0110110 56 585.1 -6.5 000111 E5 1011010 50 655.4 -10.3 001000 F5 1111011 47 697.2 -3.1 001001 G5 0011011 42 780.2 -8.4 001010 A5 1011000 37 885.6 +11.0 001011 B5 0100101 33 993.0 +9.1 001100 C6 1101001 31 1057.0 +17.3 점수 1473, 반응 427 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "score": 1409,
+      "comments": 166,
+      "text": "",
+      "summary": "Shellvetica.  점수 1409, 반응 166 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "Getting Started with Open Models",
       "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "score": 895,
-      "comments": 128,
+      "score": 1225,
+      "comments": 164,
       "text": "Author here. This is a tidied-up GiST of a comment thread on another article: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50990354\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50990354</a><p>I apologise for the appearance of self-promotion. I chose a GiST rather than to link back to a company or personal blog to avoid the appearance of advancing one&#x27;s &quot;brand&quot;. I&#x27;m just trying to get the word out for folks who have heard of open models but haven&#x27;t taken the leap, and, with the Anthropic news of late, it seemed a good a time as any for this write-up.<p>Suggestions for improvements or clarifications welcome and encouraged.",
-      "summary": "Getting Started with Open Models. This is a tidied-up GiST of a comment thread on another article: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50990354 I apologise for the appearance of self-promotion. I chose a GiST rather than to link back to a company or personal blog to avoid the appearance of advancing one&#x27;s &quot;brand&quot;. 점수 895, 반응 128 기준 인기 이슈입니다."
+      "summary": "Getting Started with Open Models. This is a tidied-up GiST of a comment thread on another article: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50990354 I apologise for the appearance of self-promotion. I chose a GiST rather than to link back to a company or personal blog to avoid the appearance of advancing one&#x27;s &quot;brand&quot;. 점수 1225, 반응 164 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "score": 967,
+      "comments": 308,
+      "text": "",
+      "summary": "Opus had silently removed full protein sequences from our mutation SFT data. 점수 967, 반응 308 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
       "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-      "score": 751,
-      "comments": 1056,
+      "score": 909,
+      "comments": 1106,
       "text": "<a href=\"https:&#x2F;&#x2F;www.thefirewall.eu&#x2F;en&#x2F;articles&#x2F;offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct\" rel=\"nofollow\">https:&#x2F;&#x2F;www.thefirewall.eu&#x2F;en&#x2F;articles&#x2F;offlimits-en-the-fire...</a>",
-      "summary": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands. https:&#x2F;&#x2F;www.thefirewall.eu&#x2F;en&#x2F;articles&#x2F;offlimits-en-the-fire... 점수 751, 반응 1056 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "score": 466,
-      "comments": 214,
-      "text": "",
-      "summary": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs. 점수 466, 반응 214 기준 인기 이슈입니다."
+      "summary": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands. https:&#x2F;&#x2F;www.thefirewall.eu&#x2F;en&#x2F;articles&#x2F;offlimits-en-the-fire... 점수 909, 반응 1106 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "Backdoor in upstream anacron since Dec 2025",
       "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "score": 442,
-      "comments": 117,
+      "score": 616,
+      "comments": 232,
       "text": "",
-      "summary": "Backdoor in upstream anacron since Dec 2025. 점수 442, 반응 117 기준 인기 이슈입니다."
+      "summary": "Backdoor in upstream anacron since Dec 2025. 점수 616, 반응 232 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
-      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
-      "score": 259,
-      "comments": 69,
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "score": 517,
+      "comments": 234,
       "text": "",
-      "summary": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation. 점수 259, 반응 69 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-      "url": "https://mackgrenfell.com/berlin-wall",
-      "score": 244,
-      "comments": 89,
-      "text": "",
-      "summary": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti. 점수 244, 반응 89 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
-      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
-      "score": 237,
-      "comments": 105,
-      "text": "",
-      "summary": "New technology can diagnose four deadly diseases in an hour with little blood. 점수 237, 반응 105 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "The hard problem of consciousness doesn't correlate with anything",
-      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-      "score": 233,
-      "comments": 401,
-      "text": "",
-      "summary": "The hard problem of consciousness doesn't correlate with anything. 점수 233, 반응 401 기준 인기 이슈입니다."
+      "summary": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs. 점수 517, 반응 234 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "A full 0-click AirDrop chain from a TLS bug",
       "url": "https://calif.io/research/airdrop",
-      "score": 232,
-      "comments": 69,
+      "score": 372,
+      "comments": 107,
       "text": "",
-      "summary": "A full 0-click AirDrop chain from a TLS bug. 점수 232, 반응 69 기준 인기 이슈입니다."
+      "summary": "A full 0-click AirDrop chain from a TLS bug. 점수 372, 반응 107 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "The hard problem of consciousness doesn't correlate with anything",
+      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+      "score": 293,
+      "comments": 500,
+      "text": "",
+      "summary": "The hard problem of consciousness doesn't correlate with anything. 점수 293, 반응 500 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
       "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-      "score": 229,
-      "comments": 108,
+      "score": 274,
+      "comments": 130,
       "text": "",
-      "summary": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets. 점수 229, 반응 108 기준 인기 이슈입니다."
+      "summary": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets. 점수 274, 반응 130 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "Show HN: Say Sans – see how English sounds",
       "url": "https://adam.am/saysans/",
-      "score": 203,
-      "comments": 99,
+      "score": 248,
+      "comments": 135,
       "text": "",
-      "summary": "Show HN: Say Sans – see how English sounds. 점수 203, 반응 99 기준 인기 이슈입니다."
+      "summary": "Show HN: Say Sans – see how English sounds. 점수 248, 반응 135 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+      "url": "https://yle.fi/a/74-20264001",
+      "score": 245,
+      "comments": 250,
+      "text": "",
+      "summary": "Object shot down by Finland \"highly likely\" a Russian cruise missile. 점수 245, 반응 250 기준 인기 이슈입니다."
     }
   ],
   "topKeywords": [
@@ -158,7 +247,11 @@
     },
     {
       "keyword": "code",
-      "count": 6
+      "count": 7
+    },
+    {
+      "keyword": "https",
+      "count": 5
     },
     {
       "keyword": "x27",
@@ -169,40 +262,36 @@
       "count": 5
     },
     {
-      "keyword": "https",
-      "count": 4
+      "keyword": "anything",
+      "count": 3
+    },
+    {
+      "keyword": "any",
+      "count": 3
+    },
+    {
+      "keyword": "platform",
+      "count": 3
+    },
+    {
+      "keyword": "firecrawl",
+      "count": 3
+    },
+    {
+      "keyword": "self-host",
+      "count": 3
+    },
+    {
+      "keyword": "prompts",
+      "count": 3
+    },
+    {
+      "keyword": "open",
+      "count": 3
     },
     {
       "keyword": "christmas",
       "count": 3
-    },
-    {
-      "keyword": "start",
-      "count": 3
-    },
-    {
-      "keyword": "loop",
-      "count": 3
-    },
-    {
-      "keyword": "news",
-      "count": 3
-    },
-    {
-      "keyword": "company",
-      "count": 2
-    },
-    {
-      "keyword": "merry",
-      "count": 2
-    },
-    {
-      "keyword": "pre",
-      "count": 2
-    },
-    {
-      "keyword": "rom",
-      "count": 2
     }
   ],
   "meta": {
