@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T05:45:56.042624+00:00",
+  "updatedAt": "2026-12-27T13:17:31.125398+00:00",
   "status": "ok",
   "count": 25,
   "errors": [
@@ -10,253 +10,229 @@
       "source": "GitHub Repos",
       "title": "morluto/rea",
       "url": "https://github.com/morluto/rea",
-      "score": 511914,
-      "comments": 991,
+      "score": 512259,
+      "comments": 1051,
       "text": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools 점수 511914, 반응 991 기준 인기 이슈입니다."
+      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools 점수 512259, 반응 1051 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
-      "score": 396889,
-      "comments": 10299,
+      "score": 396911,
+      "comments": 10306,
       "text": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "summary": "The AI that really does things. 점수 396889, 반응 10299 기준 인기 이슈입니다."
+      "summary": "The AI that really does things. 점수 396911, 반응 10306 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
-      "score": 344199,
+      "score": 344338,
       "comments": 253,
       "text": "An agentic skills framework & software development methodology that works.",
-      "summary": "An agentic skills framework & software development methodology that works. 점수 344199, 반응 253 기준 인기 이슈입니다."
+      "summary": "An agentic skills framework & software development methodology that works. 점수 344338, 반응 253 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "score": 276498,
-      "comments": 59275,
+      "score": 276578,
+      "comments": 59405,
       "text": "The agent that grows with you",
-      "summary": "NousResearch/hermes-agent. The agent that grows with you 점수 276498, 반응 59275 기준 인기 이슈입니다."
+      "summary": "NousResearch/hermes-agent. The agent that grows with you 점수 276578, 반응 59405 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
-      "score": 224371,
-      "comments": 1168,
+      "score": 224476,
+      "comments": 1183,
       "text": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. 점수 224371, 반응 1168 기준 인기 이슈입니다."
+      "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. 점수 224476, 반응 1183 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
-      "score": 215689,
-      "comments": 1184,
+      "score": 215712,
+      "comments": 1206,
       "text": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. 점수 215689, 반응 1184 기준 인기 이슈입니다."
+      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. 점수 215712, 반응 1206 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "score": 188749,
-      "comments": 747,
+      "score": 188759,
+      "comments": 756,
       "text": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "summary": "Significant-Gravitas/AutoGPT. AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. 점수 188749, 반응 747 기준 인기 이슈입니다."
+      "summary": "Significant-Gravitas/AutoGPT. AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. 점수 188759, 반응 756 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "f/prompts.chat",
       "url": "https://github.com/f/prompts.chat",
-      "score": 181627,
+      "score": 181654,
       "comments": 124,
       "text": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "summary": "Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. 점수 181627, 반응 124 기준 인기 이슈입니다."
+      "summary": "Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. 점수 181654, 반응 124 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "AUTOMATIC1111/stable-diffusion-webui",
       "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
-      "score": 165528,
-      "comments": 2519,
+      "score": 165533,
+      "comments": 2521,
       "text": "Stable Diffusion web UI",
-      "summary": "AUTOMATIC1111/stable-diffusion-webui. Stable Diffusion web UI 점수 165528, 반응 2519 기준 인기 이슈입니다."
+      "summary": "AUTOMATIC1111/stable-diffusion-webui. Stable Diffusion web UI 점수 165533, 반응 2521 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "langgenius/dify",
       "url": "https://github.com/langgenius/dify",
-      "score": 163780,
-      "comments": 1747,
+      "score": 163804,
+      "comments": 1755,
       "text": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "summary": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack. 점수 163780, 반응 1747 기준 인기 이슈입니다."
+      "summary": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack. 점수 163804, 반응 1755 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "open-webui/open-webui",
       "url": "https://github.com/open-webui/open-webui",
-      "score": 162208,
-      "comments": 296,
+      "score": 162230,
+      "comments": 298,
       "text": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-      "summary": "open-webui/open-webui. User-friendly AI Interface (Supports Ollama, OpenAI API, ...) 점수 162208, 반응 296 기준 인기 이슈입니다."
+      "summary": "open-webui/open-webui. User-friendly AI Interface (Supports Ollama, OpenAI API, ...) 점수 162230, 반응 298 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "Snailclimb/JavaGuide",
       "url": "https://github.com/Snailclimb/JavaGuide",
-      "score": 159991,
+      "score": 159992,
       "comments": 16,
       "text": "从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 AI 编程。",
-      "summary": "Snailclimb/JavaGuide. 从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 AI 编程。 점수 159991, 반응 16 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Tell HN: Everyone is building something and no one is using anything",
-      "url": "https://news.ycombinator.com/item?id=51061881",
-      "score": 1527,
-      "comments": 1083,
-      "text": "We have a serious supply and demand problem in software right now. There are thousands of amazing non &quot;fire and forget slop&quot; projects being released every single day but no one is actually installing and using any of it.<p>Every person that is part of a niche community or used to be the audience is now spending all their time building their own thing for their community of users to also not try because they are all building their own things.<p>All this code needs direction we are drowning in it and no one is acting as any kind of ringleader, many of these agents would be better off giving people a multiple choice list of things they want their tokens going to and letting larger scale orgs define the tasks so we could at least get something of value out on the other side.",
-      "summary": "Tell HN: Everyone is building something and no one is using anything. We have a serious supply and demand problem in software right now. There are thousands of amazing non &quot;fire and forget slop&quot; projects being released every single day but no one is actually installing and using any of it. 점수 1527, 반응 1083 기준 인기 이슈입니다."
+      "summary": "Snailclimb/JavaGuide. 从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 AI 编程。 점수 159992, 반응 16 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "score": 914,
-      "comments": 371,
+      "score": 1089,
+      "comments": 426,
       "text": "",
-      "summary": "Frontier AI arrives in laptop-sized open models approximately 11 months later. 점수 914, 반응 371 기준 인기 이슈입니다."
+      "summary": "Frontier AI arrives in laptop-sized open models approximately 11 months later. 점수 1089, 반응 426 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "The bitter lesson of biology: Compute doesn’t always win",
       "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-      "score": 333,
-      "comments": 356,
+      "score": 420,
+      "comments": 422,
       "text": "",
-      "summary": "The bitter lesson of biology: Compute doesn’t always win. 점수 333, 반응 356 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-      "score": 291,
-      "comments": 72,
-      "text": "",
-      "summary": "Pill designed to remove radioactive metals well tolerated in first human trial. 점수 291, 반응 72 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Roughly Here: Finds where you are from network delay alone",
-      "url": "https://roughlyhere.com/",
-      "score": 262,
-      "comments": 110,
-      "text": "",
-      "summary": "Roughly Here: Finds where you are from network delay alone. 점수 262, 반응 110 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-      "score": 204,
-      "comments": 51,
-      "text": "",
-      "summary": "Pebble mosaic found at the school where Aristotle taught Alexander the Great. 점수 204, 반응 51 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "score": 169,
-      "comments": 79,
-      "text": "",
-      "summary": "Proxmox VE flaw lets container console users run commands as root on the host. 점수 169, 반응 79 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
-      "url": "https://github.com/bazelbuild/bazel/issues/32824",
-      "score": 167,
-      "comments": 31,
-      "text": "",
-      "summary": "Project Skymetal: Incrementally Porting Bazel from Java to Rust. 점수 167, 반응 31 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "UK Pirate Radio – Archive of British pirate radio stations",
-      "url": "https://ukpirateradio.co.uk/",
-      "score": 164,
-      "comments": 43,
-      "text": "",
-      "summary": "UK Pirate Radio – Archive of British pirate radio stations. 점수 164, 반응 43 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "We Built the Saturn V",
-      "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
-      "score": 154,
-      "comments": 49,
-      "text": "",
-      "summary": "We Built the Saturn V. 점수 154, 반응 49 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-      "score": 143,
-      "comments": 34,
-      "text": "",
-      "summary": "Is buffer overflow detection already clean in Qwen3-32B?. 점수 143, 반응 34 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "CosyAI: Cooperative Self-Hosting",
-      "url": "https://cosyai.org/cooperative-self-hosting/",
-      "score": 139,
-      "comments": 39,
-      "text": "",
-      "summary": "CosyAI: Cooperative Self-Hosting. 점수 139, 반응 39 기준 인기 이슈입니다."
+      "summary": "The bitter lesson of biology: Compute doesn’t always win. 점수 420, 반응 422 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
       "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-      "score": 138,
-      "comments": 7,
+      "score": 390,
+      "comments": 30,
       "text": "",
-      "summary": "Filling arbitrary shapes with non-overlapping procedural floral patterns. 점수 138, 반응 7 기준 인기 이슈입니다."
+      "summary": "Filling arbitrary shapes with non-overlapping procedural floral patterns. 점수 390, 반응 30 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "score": 331,
+      "comments": 78,
+      "text": "",
+      "summary": "Pill designed to remove radioactive metals well tolerated in first human trial. 점수 331, 반응 78 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Roughly Here: Finds where you are from network delay alone",
+      "url": "https://roughlyhere.com/",
+      "score": 328,
+      "comments": 139,
+      "text": "",
+      "summary": "Roughly Here: Finds where you are from network delay alone. 점수 328, 반응 139 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "score": 242,
+      "comments": 72,
+      "text": "",
+      "summary": "Pebble mosaic found at the school where Aristotle taught Alexander the Great. 점수 242, 반응 72 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "score": 208,
+      "comments": 87,
+      "text": "",
+      "summary": "Proxmox VE flaw lets container console users run commands as root on the host. 점수 208, 반응 87 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "url": "https://ukpirateradio.co.uk/",
+      "score": 206,
+      "comments": 64,
+      "text": "",
+      "summary": "UK Pirate Radio – Archive of British pirate radio stations. 점수 206, 반응 64 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "State of Obsidian 2026",
+      "url": "https://obsidian.md/2026/",
+      "score": 189,
+      "comments": 102,
+      "text": "",
+      "summary": "State of Obsidian 2026. 점수 189, 반응 102 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "score": 185,
+      "comments": 119,
+      "text": "",
+      "summary": "Japan's word of the year is 'gyurareru', a term for losing your job to AI. 점수 185, 반응 119 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "We Built the Saturn V",
+      "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
+      "score": 183,
+      "comments": 63,
+      "text": "",
+      "summary": "We Built the Saturn V. 점수 183, 반응 63 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "score": 181,
+      "comments": 42,
+      "text": "",
+      "summary": "Is buffer overflow detection already clean in Qwen3-32B?. 점수 181, 반응 42 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Dav1d 1.6.0 Concorde",
+      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "score": 173,
+      "comments": 37,
+      "text": "",
+      "summary": "Dav1d 1.6.0 Concorde. 점수 173, 반응 37 기준 인기 이슈입니다."
     }
   ],
   "topKeywords": [
-    {
-      "keyword": "their",
-      "count": 5
-    },
-    {
-      "keyword": "any",
-      "count": 4
-    },
-    {
-      "keyword": "building",
-      "count": 4
-    },
-    {
-      "keyword": "one",
-      "count": 4
-    },
-    {
-      "keyword": "anything",
-      "count": 3
-    },
-    {
-      "keyword": "things",
-      "count": 3
-    },
     {
       "keyword": "platform",
       "count": 3
@@ -266,15 +242,7 @@
       "count": 3
     },
     {
-      "keyword": "agents",
-      "count": 3
-    },
-    {
       "keyword": "self-host",
-      "count": 3
-    },
-    {
-      "keyword": "own",
       "count": 3
     },
     {
@@ -282,16 +250,48 @@
       "count": 3
     },
     {
-      "keyword": "community",
-      "count": 3
+      "keyword": "anything",
+      "count": 2
     },
     {
-      "keyword": "java",
-      "count": 3
+      "keyword": "everything",
+      "count": 2
     },
     {
-      "keyword": "all",
-      "count": 3
+      "keyword": "native",
+      "count": 2
+    },
+    {
+      "keyword": "discord",
+      "count": 2
+    },
+    {
+      "keyword": "openclaw",
+      "count": 2
+    },
+    {
+      "keyword": "any",
+      "count": 2
+    },
+    {
+      "keyword": "agentic",
+      "count": 2
+    },
+    {
+      "keyword": "infrastructure",
+      "count": 2
+    },
+    {
+      "keyword": "agents",
+      "count": 2
+    },
+    {
+      "keyword": "web",
+      "count": 2
+    },
+    {
+      "keyword": "cloud",
+      "count": 2
     }
   ],
   "meta": {
