@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T06:34:22.244563+00:00",
+  "updatedAt": "2026-12-28T19:01:06.261930+00:00",
   "status": "ok",
   "count": 25,
   "errors": [
@@ -10,239 +10,267 @@
       "source": "GitHub Repos",
       "title": "morluto/rea",
       "url": "https://github.com/morluto/rea",
-      "score": 513056,
-      "comments": 1053,
+      "score": 513885,
+      "comments": 1087,
       "text": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools 점수 513056, 반응 1053 기준 인기 이슈입니다."
+      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools 점수 513885, 반응 1087 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
-      "score": 396948,
-      "comments": 10274,
+      "score": 396980,
+      "comments": 10264,
       "text": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "summary": "The AI that really does things. 점수 396948, 반응 10274 기준 인기 이슈입니다."
+      "summary": "The AI that really does things. 점수 396980, 반응 10264 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
-      "score": 344654,
+      "score": 344968,
       "comments": 255,
       "text": "An agentic skills framework & software development methodology that works.",
-      "summary": "An agentic skills framework & software development methodology that works. 점수 344654, 반응 255 기준 인기 이슈입니다."
+      "summary": "An agentic skills framework & software development methodology that works. 점수 344968, 반응 255 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "score": 276747,
-      "comments": 59191,
+      "score": 276922,
+      "comments": 58851,
       "text": "The agent that grows with you",
-      "summary": "NousResearch/hermes-agent. The agent that grows with you 점수 276747, 반응 59191 기준 인기 이슈입니다."
+      "summary": "NousResearch/hermes-agent. The agent that grows with you 점수 276922, 반응 58851 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
-      "score": 224700,
-      "comments": 1196,
+      "score": 224966,
+      "comments": 1214,
       "text": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. 점수 224700, 반응 1196 기준 인기 이슈입니다."
+      "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. 점수 224966, 반응 1214 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
-      "score": 215779,
-      "comments": 1232,
+      "score": 215841,
+      "comments": 1237,
       "text": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. 점수 215779, 반응 1232 기준 인기 이슈입니다."
+      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. 점수 215841, 반응 1237 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "score": 188788,
-      "comments": 763,
+      "score": 188797,
+      "comments": 771,
       "text": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "summary": "Significant-Gravitas/AutoGPT. AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. 점수 188788, 반응 763 기준 인기 이슈입니다."
+      "summary": "Significant-Gravitas/AutoGPT. AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. 점수 188797, 반응 771 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "f/prompts.chat",
       "url": "https://github.com/f/prompts.chat",
-      "score": 181686,
+      "score": 181722,
       "comments": 124,
       "text": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "summary": "Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. 점수 181686, 반응 124 기준 인기 이슈입니다."
+      "summary": "Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. 점수 181722, 반응 124 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "AUTOMATIC1111/stable-diffusion-webui",
       "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
-      "score": 165536,
+      "score": 165539,
       "comments": 2521,
       "text": "Stable Diffusion web UI",
-      "summary": "AUTOMATIC1111/stable-diffusion-webui. Stable Diffusion web UI 점수 165536, 반응 2521 기준 인기 이슈입니다."
+      "summary": "AUTOMATIC1111/stable-diffusion-webui. Stable Diffusion web UI 점수 165539, 반응 2521 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "langgenius/dify",
       "url": "https://github.com/langgenius/dify",
-      "score": 163852,
-      "comments": 1794,
+      "score": 163871,
+      "comments": 1812,
       "text": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "summary": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack. 점수 163852, 반응 1794 기준 인기 이슈입니다."
+      "summary": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack. 점수 163871, 반응 1812 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "open-webui/open-webui",
       "url": "https://github.com/open-webui/open-webui",
-      "score": 162290,
-      "comments": 311,
+      "score": 162348,
+      "comments": 321,
       "text": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-      "summary": "open-webui/open-webui. User-friendly AI Interface (Supports Ollama, OpenAI API, ...) 점수 162290, 반응 311 기준 인기 이슈입니다."
+      "summary": "open-webui/open-webui. User-friendly AI Interface (Supports Ollama, OpenAI API, ...) 점수 162348, 반응 321 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "Snailclimb/JavaGuide",
       "url": "https://github.com/Snailclimb/JavaGuide",
-      "score": 160000,
-      "comments": 17,
+      "score": 160009,
+      "comments": 16,
       "text": "从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 AI 编程。",
-      "summary": "Snailclimb/JavaGuide. 从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 AI 编程。 점수 160000, 반응 17 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Pulling up the ladder, locking down the future",
-      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "score": 1320,
-      "comments": 581,
-      "text": "",
-      "summary": "Pulling up the ladder, locking down the future. 점수 1320, 반응 581 기준 인기 이슈입니다."
+      "summary": "Snailclimb/JavaGuide. 从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 AI 编程。 점수 160009, 반응 16 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
       "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "score": 834,
-      "comments": 228,
+      "score": 2390,
+      "comments": 668,
       "text": "",
-      "summary": "Anthropic engineer confirms putting a trojan in Claude Desktop. 점수 834, 반응 228 기준 인기 이슈입니다."
+      "summary": "Anthropic engineer confirms putting a trojan in Claude Desktop. 점수 2390, 반응 668 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
-      "title": "New Collision Attacks on SHA-512",
-      "url": "https://eprint.iacr.org/2026/3595",
-      "score": 585,
-      "comments": 176,
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "score": 1244,
+      "comments": 408,
       "text": "",
-      "summary": "New Collision Attacks on SHA-512. 점수 585, 반응 176 기준 인기 이슈입니다."
+      "summary": "Anthropic is stealing researchers' work and banning their accounts?. 점수 1244, 반응 408 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Writing Leads to Thinking",
+      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "score": 735,
+      "comments": 178,
+      "text": "",
+      "summary": "Writing Leads to Thinking. 점수 735, 반응 178 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
       "url": "http://chunkofcoal.com/posts/gpu-json/",
-      "score": 534,
+      "score": 645,
+      "comments": 108,
+      "text": "",
+      "summary": "JSON Huang: an algorithm for parsing JSON on GPUs. 점수 645, 반응 108 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "US launches airstrikes on Cuba",
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+      "score": 480,
+      "comments": 1453,
+      "text": "<a href=\"https:&#x2F;&#x2F;www.reuters.com&#x2F;live&#x2F;live-trump-says-us-has-launched-military-strike-against-cuba-2026-12-28&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.reuters.com&#x2F;live&#x2F;live-trump-says-us-has-launched...</a><p><a href=\"https:&#x2F;&#x2F;www.nytimes.com&#x2F;live&#x2F;2026&#x2F;12&#x2F;28&#x2F;world&#x2F;cuba-us-strikes-attack-military\" rel=\"nofollow\">https:&#x2F;&#x2F;www.nytimes.com&#x2F;live&#x2F;2026&#x2F;12&#x2F;28&#x2F;world&#x2F;cuba-us-strike...</a><p><a href=\"https:&#x2F;&#x2F;www.cnn.com&#x2F;2026&#x2F;12&#x2F;28&#x2F;politics&#x2F;live-news&#x2F;us-cuba-trump-strike-intl-hnk\" rel=\"nofollow\">https:&#x2F;&#x2F;www.cnn.com&#x2F;2026&#x2F;12&#x2F;28&#x2F;politics&#x2F;live-news&#x2F;us-cuba-tr...</a>",
+      "summary": "US launches airstrikes on Cuba. https:&#x2F;&#x2F;www.reuters.com&#x2F;live&#x2F;live-trump-says-us-has-launched... https:&#x2F;&#x2F;www.nytimes.com&#x2F;live&#x2F;2026&#x2F;12&#x2F;28&#x2F;world&#x2F;cuba-us-strike... 점수 480, 반응 1453 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "OpenSSH 10.7",
+      "url": "https://www.openssh.org/releasenotes.html",
+      "score": 389,
+      "comments": 93,
+      "text": "",
+      "summary": "OpenSSH 10.7.  점수 389, 반응 93 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "SomebodyGPT – Humans Replace AI",
+      "url": "https://somebodygpt.com/",
+      "score": 341,
+      "comments": 158,
+      "text": "",
+      "summary": "SomebodyGPT – Humans Replace AI. 점수 341, 반응 158 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+      "score": 319,
       "comments": 95,
       "text": "",
-      "summary": "JSON Huang: an algorithm for parsing JSON on GPUs. 점수 534, 반응 95 기준 인기 이슈입니다."
+      "summary": "Scientists found the missing nutrients bees need, boosting colonies up to 15x. 점수 319, 반응 95 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
-      "title": "Asahi Linux Progress Linux 7.4",
-      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-      "score": 490,
-      "comments": 195,
+      "title": "Claymation with Three.js",
+      "url": "https://github.com/fournarin/claymation",
+      "score": 260,
+      "comments": 62,
       "text": "",
-      "summary": "Asahi Linux Progress Linux 7.4. 점수 490, 반응 195 기준 인기 이슈입니다."
+      "summary": "Claymation with Three.js. 점수 260, 반응 62 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "score": 390,
-      "comments": 302,
+      "title": "Ask HN: What are you building in your Christmas holidays?",
+      "url": "https://news.ycombinator.com/item?id=51080177",
+      "score": 229,
+      "comments": 588,
+      "text": "I&#x27;ve started working on my Commander Keen FPS puzzle quake like platformer remake, and it&#x27;s tons of fun to work on!<p>Still early stage, lots of bugs included, but that&#x27;s what we&#x27;re building things like this for, right?<p>Video: <a href=\"https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=cS_yhG3PGwI\" rel=\"nofollow\">https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=cS_yhG3PGwI</a><p>PS: Also, belated Merry Christmas everyone!",
+      "summary": "Ask HN: What are you building in your Christmas holidays?. I&#x27;ve started working on my Commander Keen FPS puzzle quake like platformer remake, and it&#x27;s tons of fun to work on! Still early stage, lots of bugs included, but that&#x27;s what we&#x27;re building things like this for, right? 점수 229, 반응 588 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "url": "https://status.ansible.community",
+      "score": 226,
+      "comments": 91,
       "text": "",
-      "summary": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023. 점수 390, 반응 302 기준 인기 이슈입니다."
+      "summary": "Ansible Galaxy down over 24 hours, no ETA for recovery. 점수 226, 반응 91 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
-      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "url": "https://tinyapps.org/",
-      "score": 363,
-      "comments": 77,
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "url": "https://it.arizona.edu/incident",
+      "score": 210,
+      "comments": 23,
       "text": "",
-      "summary": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac. 점수 363, 반응 77 기준 인기 이슈입니다."
+      "summary": "University of Arizona Systems Down After Cybersecurity Incident. 점수 210, 반응 23 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
-      "title": "New stool test detects 90% of colorectal cancer cases",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-      "score": 360,
-      "comments": 134,
-      "text": "",
-      "summary": "New stool test detects 90% of colorectal cancer cases. 점수 360, 반응 134 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "M4 Max on Linux: up to 2.8× the battery life",
-      "url": "https://axxzywastaken.github.io/aurora-feed/",
-      "score": 359,
-      "comments": 190,
-      "text": "",
-      "summary": "M4 Max on Linux: up to 2.8× the battery life. 점수 359, 반응 190 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "He was one of the world’s most wanted men, so he bought a west African country",
-      "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
-      "score": 337,
-      "comments": 180,
-      "text": "<a href=\"https:&#x2F;&#x2F;www.economist.com&#x2F;interactive&#x2F;1843&#x2F;2026&#x2F;09&#x2F;18&#x2F;cocaine-trafficking-sierra-leone\" rel=\"nofollow\">https:&#x2F;&#x2F;www.economist.com&#x2F;interactive&#x2F;1843&#x2F;2026&#x2F;09&#x2F;18&#x2F;cocain...</a>",
-      "summary": "He was one of the world’s most wanted men, so he bought a west African country. https:&#x2F;&#x2F;www.economist.com&#x2F;interactive&#x2F;1843&#x2F;2026&#x2F;09&#x2F;18&#x2F;cocain... 점수 337, 반응 180 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Model_Citizens: 40th Chaos Communication Congress",
-      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-      "score": 248,
-      "comments": 115,
-      "text": "",
-      "summary": "Model_Citizens: 40th Chaos Communication Congress. 점수 248, 반응 115 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
-      "score": 227,
-      "comments": 219,
-      "text": "",
-      "summary": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\". 점수 227, 반응 219 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "I built a camera lens that works like the human eye [video]",
-      "url": "https://www.youtube.com/watch?v=C0heNYbhG3s",
-      "score": 165,
-      "comments": 16,
-      "text": "",
-      "summary": "I built a camera lens that works like the human eye [video]. 점수 165, 반응 16 기준 인기 이슈입니다."
+      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+      "score": 197,
+      "comments": 26,
+      "text": "<a href=\"https:&#x2F;&#x2F;media.ccc.de&#x2F;v&#x2F;40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal\" rel=\"nofollow\">https:&#x2F;&#x2F;media.ccc.de&#x2F;v&#x2F;40c3-3336-a-spacex-odyssey-hacking-th...</a>",
+      "summary": "A SpaceX Odyssey: Hacking the Starlink User Terminal. https:&#x2F;&#x2F;media.ccc.de&#x2F;v&#x2F;40c3-3336-a-spacex-odyssey-hacking-th... 점수 197, 반응 26 기준 인기 이슈입니다."
     }
   ],
   "topKeywords": [
     {
       "keyword": "x2f",
-      "count": 16
-    },
-    {
-      "keyword": "engineer",
-      "count": 3
+      "count": 55
     },
     {
       "keyword": "https",
+      "count": 11
+    },
+    {
+      "keyword": "www",
+      "count": 8
+    },
+    {
+      "keyword": "com",
+      "count": 8
+    },
+    {
+      "keyword": "href",
+      "count": 5
+    },
+    {
+      "keyword": "rel",
+      "count": 5
+    },
+    {
+      "keyword": "nofollow",
+      "count": 5
+    },
+    {
+      "keyword": "live",
+      "count": 4
+    },
+    {
+      "keyword": "x27",
+      "count": 4
+    },
+    {
+      "keyword": "down",
       "count": 3
     },
     {
@@ -254,44 +282,16 @@
       "count": 3
     },
     {
-      "keyword": "self-host",
+      "keyword": "building",
       "count": 3
     },
     {
-      "keyword": "model",
+      "keyword": "self-host",
       "count": 3
     },
     {
       "keyword": "prompts",
       "count": 3
-    },
-    {
-      "keyword": "linux",
-      "count": 3
-    },
-    {
-      "keyword": "anything",
-      "count": 2
-    },
-    {
-      "keyword": "everything",
-      "count": 2
-    },
-    {
-      "keyword": "down",
-      "count": 2
-    },
-    {
-      "keyword": "native",
-      "count": 2
-    },
-    {
-      "keyword": "discord",
-      "count": 2
-    },
-    {
-      "keyword": "openclaw",
-      "count": 2
     }
   ],
   "meta": {
