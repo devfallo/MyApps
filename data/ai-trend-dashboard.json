@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T11:53:18.366502+00:00",
+  "updatedAt": "2026-12-30T19:32:00.634226+00:00",
   "status": "ok",
   "count": 25,
   "errors": [
@@ -10,239 +10,259 @@
       "source": "GitHub Repos",
       "title": "morluto/rea",
       "url": "https://github.com/morluto/rea",
-      "score": 516498,
-      "comments": 1064,
+      "score": 516980,
+      "comments": 1088,
       "text": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools 점수 516498, 반응 1064 기준 인기 이슈입니다."
+      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools 점수 516980, 반응 1088 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
-      "score": 397086,
-      "comments": 10119,
+      "score": 397127,
+      "comments": 10152,
       "text": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "summary": "The AI that really does things. 점수 397086, 반응 10119 기준 인기 이슈입니다."
+      "summary": "The AI that really does things. 점수 397127, 반응 10152 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
-      "score": 345813,
-      "comments": 252,
+      "score": 346014,
+      "comments": 254,
       "text": "An agentic skills framework & software development methodology that works.",
-      "summary": "An agentic skills framework & software development methodology that works. 점수 345813, 반응 252 기준 인기 이슈입니다."
+      "summary": "An agentic skills framework & software development methodology that works. 점수 346014, 반응 254 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "score": 277864,
-      "comments": 58187,
+      "score": 278092,
+      "comments": 58188,
       "text": "The agent that grows with you",
-      "summary": "NousResearch/hermes-agent. The agent that grows with you 점수 277864, 반응 58187 기준 인기 이슈입니다."
+      "summary": "NousResearch/hermes-agent. The agent that grows with you 점수 278092, 반응 58188 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
-      "score": 225767,
-      "comments": 1265,
+      "score": 226198,
+      "comments": 1261,
       "text": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. 점수 225767, 반응 1265 기준 인기 이슈입니다."
+      "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. 점수 226198, 반응 1261 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
-      "score": 216029,
-      "comments": 1202,
+      "score": 216058,
+      "comments": 1201,
       "text": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. 점수 216029, 반응 1202 기준 인기 이슈입니다."
+      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. 점수 216058, 반응 1201 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "score": 188824,
-      "comments": 800,
+      "score": 188830,
+      "comments": 801,
       "text": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "summary": "Significant-Gravitas/AutoGPT. AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. 점수 188824, 반응 800 기준 인기 이슈입니다."
+      "summary": "Significant-Gravitas/AutoGPT. AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. 점수 188830, 반응 801 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "f/prompts.chat",
       "url": "https://github.com/f/prompts.chat",
-      "score": 181834,
-      "comments": 129,
+      "score": 181851,
+      "comments": 130,
       "text": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "summary": "Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. 점수 181834, 반응 129 기준 인기 이슈입니다."
+      "summary": "Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. 점수 181851, 반응 130 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "AUTOMATIC1111/stable-diffusion-webui",
       "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
-      "score": 165530,
+      "score": 165536,
       "comments": 2521,
       "text": "Stable Diffusion web UI",
-      "summary": "AUTOMATIC1111/stable-diffusion-webui. Stable Diffusion web UI 점수 165530, 반응 2521 기준 인기 이슈입니다."
+      "summary": "AUTOMATIC1111/stable-diffusion-webui. Stable Diffusion web UI 점수 165536, 반응 2521 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "langgenius/dify",
       "url": "https://github.com/langgenius/dify",
-      "score": 163976,
-      "comments": 1854,
+      "score": 163994,
+      "comments": 1860,
       "text": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "summary": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack. 점수 163976, 반응 1854 기준 인기 이슈입니다."
+      "summary": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack. 점수 163994, 반응 1860 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "open-webui/open-webui",
       "url": "https://github.com/open-webui/open-webui",
-      "score": 162515,
-      "comments": 317,
+      "score": 162526,
+      "comments": 328,
       "text": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-      "summary": "open-webui/open-webui. User-friendly AI Interface (Supports Ollama, OpenAI API, ...) 점수 162515, 반응 317 기준 인기 이슈입니다."
+      "summary": "open-webui/open-webui. User-friendly AI Interface (Supports Ollama, OpenAI API, ...) 점수 162526, 반응 328 기준 인기 이슈입니다."
     },
     {
       "source": "GitHub Repos",
       "title": "Snailclimb/JavaGuide",
       "url": "https://github.com/Snailclimb/JavaGuide",
-      "score": 160066,
-      "comments": 9,
+      "score": 160081,
+      "comments": 8,
       "text": "从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 Agent 面试。",
-      "summary": "Snailclimb/JavaGuide. 从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 Agent 面试。 점수 160066, 반응 9 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Unauthorized exfiltration from a testing environment",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "score": 1686,
-      "comments": 849,
-      "text": "<a href=\"https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;dec&#x2F;29&#x2F;google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas\" rel=\"nofollow\">https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;dec&#x2F;29&#x2F;google-sa...</a><p><a href=\"https:&#x2F;&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;29&#x2F;technology&#x2F;google-attacker-stole-code-ai-models.html\" rel=\"nofollow\">https:&#x2F;&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;29&#x2F;technology&#x2F;google-attacke...</a>",
-      "summary": "Unauthorized exfiltration from a testing environment. https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;dec&#x2F;29&#x2F;google-sa... https:&#x2F;&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;29&#x2F;technology&#x2F;google-attacke... 점수 1686, 반응 849 기준 인기 이슈입니다."
+      "summary": "Snailclimb/JavaGuide. 从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 Agent 面试。 점수 160081, 반응 8 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "A 26-year-old glibc bug that gives you root without a password",
       "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "score": 1171,
-      "comments": 500,
+      "score": 1373,
+      "comments": 609,
       "text": "",
-      "summary": "A 26-year-old glibc bug that gives you root without a password. 점수 1171, 반응 500 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Europe's Electricity, Live",
-      "url": "https://380kv.eu/",
-      "score": 772,
-      "comments": 347,
-      "text": "",
-      "summary": "Europe's Electricity, Live. 점수 772, 반응 347 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Ask HN: Best short but information dense books?",
-      "url": "https://news.ycombinator.com/item?id=51109767",
-      "score": 615,
-      "comments": 414,
-      "text": "For example one I came across that I found really great is called The Machinery of Life<p>It basically explains how proteins are made and lots of different cellular machinery&#x2F;processes in about 150 pages with a bunch of visualizations<p>Any other books like this where it’s information dense but short and not just a textbook?<p>To put it like karpathy, a high “eurekas per second”",
-      "summary": "Ask HN: Best short but information dense books?. For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery&#x2F;processes in about 150 pages with a bunch of visualizations Any other books like this where it’s information dense but short and not just a textbook? To put it like karpathy, a high “eurekas per second” 점수 615, 반응 414 기준 인기 이슈입니다."
+      "summary": "A 26-year-old glibc bug that gives you root without a password. 점수 1373, 반응 609 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
       "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "score": 610,
-      "comments": 251,
+      "score": 1264,
+      "comments": 537,
       "text": "",
-      "summary": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments. 점수 610, 반응 251 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Why is everyone making the same game?",
-      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-      "score": 603,
-      "comments": 407,
-      "text": "",
-      "summary": "Why is everyone making the same game?. 점수 603, 반응 407 기준 인기 이슈입니다."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "url": "https://github.com/simeronAI/marlin",
-      "score": 545,
-      "comments": 135,
-      "text": "",
-      "summary": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s. 점수 545, 반응 135 기준 인기 이슈입니다."
+      "summary": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments. 점수 1264, 반응 537 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
       "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
       "url": "https://news.ycombinator.com/item?id=51090202",
-      "score": 355,
-      "comments": 242,
+      "score": 952,
+      "comments": 658,
       "text": "I applied for an engineering role and was sent a 90-minute HackerRank assessment that requires their Desktop App on macOS.<p>Before you can even see a question, the app blocks you from continuing unless you grant:<p>- Screen Recording\n- Accessibility\n- Full Disk Access<p>On macOS, Full Disk Access isn&#x27;t a narrow &quot;check system security settings&quot; toggle it&#x27;s a broad TCC grant that bypasses sandboxing for a closed-source binary. Meanwhile, HackerRank&#x27;s own &quot;Desktop App Mode&quot; knowledge base article (updated Dec 22, 2026) lists webcam, display checks, and screen sharing, without mentioning Full Disk Access or Accessibility at all.<p>I&#x27;m in a position where I can walk away from the process, so I did. My bigger concern is candidates who actually need the job and don&#x27;t have much leverage to say no.<p>Link to their doc: https:&#x2F;&#x2F;support.hackerrank.com&#x2F;articles&#x2F;5973590014-hackerrank-desktop-app-mode<p>How are people handling this? Separate macOS user account, burner machine, or just declining?",
-      "summary": "Ask HN: Is requiring Full Disk Access for a coding test normal now?. I applied for an engineering role and was sent a 90-minute HackerRank assessment that requires their Desktop App on macOS. Before you can even see a question, the app blocks you from continuing unless you grant: - Screen Recording - Accessibility - Full Disk Access On macOS, Full Disk Access isn&#x27;t a narrow &quot;check system security settings&quot; toggle it&#x27;s a broad TCC grant that bypasses sandboxing for a closed-source binary. 점수 355, 반응 242 기준 인기 이슈입니다."
+      "summary": "Ask HN: Is requiring Full Disk Access for a coding test normal now?. I applied for an engineering role and was sent a 90-minute HackerRank assessment that requires their Desktop App on macOS. Before you can even see a question, the app blocks you from continuing unless you grant: - Screen Recording - Accessibility - Full Disk Access On macOS, Full Disk Access isn&#x27;t a narrow &quot;check system security settings&quot; toggle it&#x27;s a broad TCC grant that bypasses sandboxing for a closed-source binary. 점수 952, 반응 658 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
-      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-      "score": 328,
-      "comments": 47,
+      "title": "Europe's Electricity, Live",
+      "url": "https://380kv.eu/",
+      "score": 875,
+      "comments": 402,
       "text": "",
-      "summary": "Japan engineer behind QR code drew inspiration from Go board games with father. 점수 328, 반응 47 기준 인기 이슈입니다."
+      "summary": "Europe's Electricity, Live. 점수 875, 반응 402 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
-      "title": "The next wave of software innovation will come from removing layers",
-      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
-      "score": 299,
-      "comments": 182,
-      "text": "",
-      "summary": "The next wave of software innovation will come from removing layers. 점수 299, 반응 182 기준 인기 이슈입니다."
+      "title": "Ask HN: Best short but information dense books?",
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "score": 786,
+      "comments": 519,
+      "text": "For example one I came across that I found really great is called The Machinery of Life<p>It basically explains how proteins are made and lots of different cellular machinery&#x2F;processes in about 150 pages with a bunch of visualizations<p>Any other books like this where it’s information dense but short and not just a textbook?<p>To put it like karpathy, a high “eurekas per second”",
+      "summary": "Ask HN: Best short but information dense books?. For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery&#x2F;processes in about 150 pages with a bunch of visualizations Any other books like this where it’s information dense but short and not just a textbook? To put it like karpathy, a high “eurekas per second” 점수 786, 반응 519 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-      "score": 296,
-      "comments": 24,
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "score": 484,
+      "comments": 196,
       "text": "",
-      "summary": "Happy 17th Birthday to Krebsonsecurity.com. 점수 296, 반응 24 기준 인기 이슈입니다."
+      "summary": "Ladybird is now available for Windows. 점수 484, 반응 196 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
-      "title": "Small, quirky, needy: building language models from scratch [video]",
-      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-      "score": 274,
-      "comments": 35,
-      "text": "",
-      "summary": "Small, quirky, needy: building language models from scratch [video]. 점수 274, 반응 35 기준 인기 이슈입니다."
+      "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
+      "url": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
+      "score": 342,
+      "comments": 225,
+      "text": "<a href=\"https:&#x2F;&#x2F;boingboing.net&#x2F;2026&#x2F;12&#x2F;27&#x2F;1700-rave-tapes-uploaded-to-the-internet-archive.html\" rel=\"nofollow\">https:&#x2F;&#x2F;boingboing.net&#x2F;2026&#x2F;12&#x2F;27&#x2F;1700-rave-tapes-uploaded-t...</a><p><a href=\"https:&#x2F;&#x2F;archive.org&#x2F;details&#x2F;rave-tapes-1988-1991\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.org&#x2F;details&#x2F;rave-tapes-1988-1991</a><p><a href=\"https:&#x2F;&#x2F;archive.org&#x2F;details&#x2F;rave-tapes-1992\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.org&#x2F;details&#x2F;rave-tapes-1992</a><p><a href=\"https:&#x2F;&#x2F;archive.org&#x2F;details&#x2F;rave-tapes-1993\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.org&#x2F;details&#x2F;rave-tapes-1993</a><p><a href=\"https:&#x2F;&#x2F;archive.org&#x2F;details&#x2F;rave-tapes-1994\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.org&#x2F;details&#x2F;rave-tapes-1994</a><p><a href=\"https:&#x2F;&#x2F;archive.org&#x2F;details&#x2F;rave-tapes-1995\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.org&#x2F;details&#x2F;rave-tapes-1995</a>",
+      "summary": "1700 rave tapes from 1988-1995 uploaded to Internet Archive. https:&#x2F;&#x2F;boingboing.net&#x2F;2026&#x2F;12&#x2F;27&#x2F;1700-rave-tapes-uploaded-t... https:&#x2F;&#x2F;archive.org&#x2F;details&#x2F;rave-tapes-1988-1991 https:&#x2F;&#x2F;archive.org&#x2F;details&#x2F;rave-tapes-1992 https:&#x2F;&#x2F;archive.org&#x2F;details&#x2F;rave-tapes-1993 https:&#x2F;&#x2F;archive.org&#x2F;details&#x2F;rave-tapes-1994 https:&#x2F;&#x2F;archive.org&#x2F;details&#x2F;rave-tapes-1995 점수 342, 반응 225 기준 인기 이슈입니다."
     },
     {
       "source": "Hacker News",
-      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-      "score": 255,
-      "comments": 41,
+      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+      "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+      "score": 335,
+      "comments": 195,
       "text": "",
-      "summary": "ConfusedTCP: Linux remote kernel memory corruption on default configuration. 점수 255, 반응 41 기준 인기 이슈입니다."
+      "summary": "'I'd like to speak to a human.' In California, that will soon be a right. 점수 335, 반응 195 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "score": 325,
+      "comments": 194,
+      "text": "",
+      "summary": "Show HN: Websites that closed for the holidays for security reasons. 점수 325, 반응 194 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "score": 314,
+      "comments": 49,
+      "text": "",
+      "summary": "How LLMs work, an intuitive and visual guide. 점수 314, 반응 49 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Beating Neural Nets with Code",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "score": 279,
+      "comments": 90,
+      "text": "",
+      "summary": "Beating Neural Nets with Code. 점수 279, 반응 90 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "url": "https://arxiv.org/abs/2612.42643",
+      "score": 184,
+      "comments": 59,
+      "text": "",
+      "summary": "A fast, formally verified, and trustworthy Wasm compiler. 점수 184, 반응 59 기준 인기 이슈입니다."
+    },
+    {
+      "source": "Hacker News",
+      "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+      "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+      "score": 154,
+      "comments": 86,
+      "text": "",
+      "summary": "visa sponsorship for most positions in its consulting division. 점수 154, 반응 86 기준 인기 이슈입니다."
     }
   ],
   "topKeywords": [
     {
       "keyword": "x2f",
-      "count": 33
+      "count": 57
     },
     {
       "keyword": "https",
+      "count": 14
+    },
+    {
+      "keyword": "archive",
+      "count": 11
+    },
+    {
+      "keyword": "org",
+      "count": 10
+    },
+    {
+      "keyword": "details",
+      "count": 10
+    },
+    {
+      "keyword": "href",
       "count": 6
     },
     {
-      "keyword": "com",
+      "keyword": "rel",
+      "count": 6
+    },
+    {
+      "keyword": "nofollow",
       "count": 6
     },
     {
@@ -255,14 +275,6 @@
     },
     {
       "keyword": "app",
-      "count": 4
-    },
-    {
-      "keyword": "www",
-      "count": 4
-    },
-    {
-      "keyword": "technology",
       "count": 4
     },
     {
@@ -279,18 +291,6 @@
     },
     {
       "keyword": "any",
-      "count": 3
-    },
-    {
-      "keyword": "platform",
-      "count": 3
-    },
-    {
-      "keyword": "firecrawl",
-      "count": 3
-    },
-    {
-      "keyword": "self-host",
       "count": 3
     }
   ],
